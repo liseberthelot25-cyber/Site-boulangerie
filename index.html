@@ -8,7 +8,7 @@
 <link rel="icon" href="logo-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <style>
   :root{
     --cream:#FBF6EF; --brown:#3B2A1E; --brown-soft:#4A3B2C; --orange:#A47551;
@@ -377,6 +377,156 @@
     .produits-head h1, .boutique-head h1, .actu-head h1, .contact-head h1 { font-size: 38px; }
     .maison-intro h1 { font-size: 40px; }
   }
+
+  /* ===== NOËL 2026 (montagne : bleu glacier + chalet) ===== */
+  .noel-over [data-noel] { display: none !important; }
+  .mm-nav a.mm-noel { color: #B9D9E8; }
+  .noel-teaser { padding: 48px 20px 0; max-width: 1100px; margin: 0 auto; }
+  .nt-card { display: grid; grid-template-columns: 1fr; background: #253D55; color: #F5F8FA; text-decoration: none; border-radius: 2px; overflow: hidden; }
+  .nt-photo { aspect-ratio: 1 / 1; overflow: hidden; background: #547A97; }
+  .nt-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 45%; display: block; transition: transform 0.6s ease; }
+  .nt-card:hover .nt-photo img { transform: scale(1.04); }
+  .nt-copy { padding: 28px 24px 32px; }
+  .nt-eyebrow { font-size: 10.5px; letter-spacing: 2.5px; text-transform: uppercase; color: #B9D9E8; margin: 0 0 10px; }
+  .nt-copy h2 { font-family: 'Cormorant Garamond', 'Instrument Serif', serif; font-weight: 600; font-size: 44px; line-height: 1; margin: 0 0 12px; color: #F5F8FA; }
+  .nt-copy p.nt-text { font-size: 14px; line-height: 1.65; color: #D5E4EE; margin: 0 0 20px; max-width: 420px; }
+  .nt-btn { display: inline-block; font-size: 13px; font-weight: 600; color: #253D55; background: #F5F8FA; padding: 12px 24px; border-radius: 24px; }
+  @media (min-width: 860px) {
+    .noel-teaser { padding: 64px 24px 0; }
+    .nt-card { grid-template-columns: 0.9fr 1.1fr; align-items: stretch; }
+    .nt-photo { aspect-ratio: auto; min-height: 360px; }
+    .nt-copy { padding: 48px 56px; align-self: center; }
+    .nt-copy h2 { font-size: 64px; }
+  }
+
+  .nl { --g: #B9D9E8; --g-soft: #DCECF4; --m: #547A97; --n: #253D55; --s: #F5F8FA; --c: #E7D9C6; --w: #88674D; background: var(--s); color: var(--n); font-family: 'Manrope', sans-serif; }
+  .nl h1, .nl h2, .nl h3 { font-family: 'Cormorant Garamond', 'Instrument Serif', serif; font-weight: 600; color: var(--n); }
+  .nl-in { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+  .nl-sec { padding: 64px 0; }
+  .nl-kicker { font-size: 10.5px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--m); margin: 0 0 10px; font-weight: 600; }
+  .nl-h2 { font-size: clamp(36px, 7vw, 52px); line-height: 1.02; margin: 0 0 10px; }
+  .nl-intro { font-size: 14.5px; line-height: 1.7; color: #3F5870; margin: 0 0 30px; max-width: 560px; }
+  .nl-btn { display: inline-block; font-size: 14px; font-weight: 600; color: var(--s); background: var(--n); text-decoration: none; padding: 14px 26px; border-radius: 24px; }
+  .nl-btn.light { background: var(--s); color: var(--n); }
+  .nl-link { font-size: 13px; font-weight: 600; color: var(--n); text-decoration: none; border-bottom: 1px solid var(--m); padding-bottom: 3px; }
+
+  /* hero */
+  .nl-hero { padding: 96px 0 52px; background: linear-gradient(180deg, #C9DFEB 0%, var(--s) 100%); }
+  .nl-hero .nl-in { display: grid; gap: 34px; }
+  .nl-hero h1 { font-size: clamp(60px, 15vw, 112px); line-height: 0.92; margin: 0 0 10px; }
+  .nl-sub { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: clamp(26px, 5vw, 36px); color: var(--m); margin: 0 0 20px; }
+  .nl-lead { font-size: 15px; line-height: 1.7; color: #3F5870; margin: 0 0 26px; max-width: 430px; }
+  .nl-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 24px; }
+  .nl-sign { margin: 0; max-width: 460px; justify-self: center; width: 100%; }
+  .nl-sign .ph { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 2px; background: var(--g); }
+  .nl-sign img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .nl-sign figcaption { padding: 18px 4px 0; text-align: center; }
+  .nl-sign .nm { display: block; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 32px; line-height: 1.05; color: var(--n); }
+  .nl-sign .sv { display: block; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 24px; color: var(--w); margin: 4px 0 10px; }
+  .nl-sign .pr { display: inline-block; font-size: 13px; font-weight: 600; color: var(--s); background: var(--n); border-radius: 20px; padding: 7px 16px; }
+  @media (min-width: 860px) {
+    .nl-hero { padding: 140px 0 80px; }
+    .nl-hero .nl-in { grid-template-columns: 1fr 0.8fr; align-items: center; gap: 56px; }
+    .nl-sign { justify-self: end; }
+  }
+
+  /* commandes */
+  .nl-order { background: var(--n); color: var(--s); padding: 48px 0; }
+  .nl-order .nl-kicker { color: var(--g); }
+  .nl-order h2 { color: var(--s); font-size: clamp(30px, 6vw, 42px); line-height: 1.05; margin: 0 0 24px; }
+  .nl-dl { display: grid; gap: 14px; margin-bottom: 26px; }
+  .nl-dl > div { border: 1px solid rgba(185,217,232,0.45); border-radius: 2px; padding: 18px 20px; }
+  .nl-dl .lb { display: block; font-size: 10.5px; letter-spacing: 2px; text-transform: uppercase; color: var(--g); margin-bottom: 6px; font-weight: 600; }
+  .nl-dl .dt { display: block; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 30px; line-height: 1.1; color: var(--s); }
+  .nl-dl .hr { display: block; font-size: 14px; color: #D5E4EE; margin-top: 4px; }
+  .nl-order .tel-line { font-size: 14px; color: #D5E4EE; margin: 0; }
+  .nl-order .tel-line a { display: inline-block; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 36px; color: var(--s); text-decoration: none; border-bottom: 1px solid var(--g); margin-top: 6px; }
+  @media (min-width: 700px) { .nl-dl { grid-template-columns: 1fr 1fr; } }
+
+  /* bûches */
+  .nl-grid4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px 14px; }
+  .nl-card .ph { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 2px; background: var(--g-soft); }
+  .nl-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .nl-card h3 { font-size: 24px; line-height: 1.1; margin: 12px 0 0; text-align: center; }
+  .nl-prices { background: var(--c); border-radius: 2px; padding: 26px 24px; margin-top: 30px; }
+  .nl-prices h3 { font-size: 28px; margin: 0 0 4px; }
+  .nl-prices p.sm { font-size: 13px; color: #6B5642; margin: 0 0 14px; }
+  .nl-prow { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 12px 0; border-top: 1px solid rgba(136,103,77,0.3); }
+  .nl-prow span { font-size: 15px; font-weight: 500; }
+  .nl-prow b { font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 600; color: var(--n); }
+  @media (min-width: 860px) {
+    .nl-grid4 { grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .nl-prices { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 40px; align-items: center; padding: 34px 40px; }
+    .nl-prices .pl { margin: 0; }
+  }
+
+  /* glacées */
+  .nl-ice { background: var(--g-soft); }
+  .nl-ice .nl-in { display: grid; gap: 30px; }
+  .nl-ice .ph { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 2px; background: var(--g); max-width: 460px; width: 100%; justify-self: center; }
+  .nl-ice img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .nl-flavors { list-style: none; padding: 0; margin: 0 0 22px; }
+  .nl-flavors li { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 28px; padding: 10px 0; border-top: 1px solid rgba(37,61,85,0.2); }
+  .nl-flavors li:last-child { border-bottom: 1px solid rgba(37,61,85,0.2); }
+  .nl-pricetag { display: inline-flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+  .nl-pricetag b { font-family: 'Cormorant Garamond', serif; font-size: 44px; font-weight: 600; line-height: 1; }
+  .nl-pricetag span { font-size: 14px; color: #3F5870; }
+  @media (min-width: 860px) { .nl-ice .nl-in { grid-template-columns: 0.8fr 1fr; align-items: center; gap: 64px; } }
+
+  /* délices (sucrés + salés) */
+  .nl-items { display: grid; gap: 16px; }
+  .nl-item { background: #fff; border-radius: 2px; overflow: hidden; border: 1px solid rgba(37,61,85,0.1); }
+  .nl-item .ph { aspect-ratio: 4 / 3; overflow: hidden; background: var(--g-soft); }
+  .nl-item .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .nl-item .tx { padding: 20px 22px 22px; }
+  .nl-item h3 { font-size: 26px; line-height: 1.1; margin: 0 0 4px; }
+  .nl-item .dsc { font-size: 13.5px; line-height: 1.6; color: #3F5870; margin: 0 0 12px; }
+  .nl-item .pr { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; border-top: 1px solid rgba(37,61,85,0.14); padding-top: 12px; font-size: 14px; }
+  .nl-item .pr b { font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 600; color: var(--n); }
+  .nl-salty { background: var(--c); }
+  .nl-salty .nl-item { background: var(--s); border-color: rgba(136,103,77,0.25); }
+  .nl-chips { list-style: none; padding: 0; margin: 0 0 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+  .nl-chips li { font-size: 12.5px; color: #5E4A37; background: var(--c); border-radius: 14px; padding: 6px 12px; }
+  @media (min-width: 700px) { .nl-items { grid-template-columns: repeat(3, 1fr); gap: 20px; } .nl-items.two { grid-template-columns: repeat(2, 1fr); } }
+
+  /* pains */
+  .nl-bread-ph, .nl-table { max-width: 860px; }
+  .nl-bread-ph { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 30px; }
+  .nl-bread-ph figure { margin: 0; }
+  .nl-bread-ph .ph { aspect-ratio: 1 / 1; overflow: hidden; border-radius: 2px; background: var(--c); }
+  .nl-bread-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .nl-bread-ph figcaption { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 19px; text-align: center; margin-top: 8px; }
+  .nl-table { list-style: none; padding: 0; margin: 0; background: #fff; border: 1px solid rgba(37,61,85,0.12); border-radius: 2px; }
+  .nl-table li { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "n p" "w p"; column-gap: 14px; align-items: center; padding: 14px 20px; border-top: 1px solid rgba(37,61,85,0.1); }
+  .nl-table li:first-child { border-top: 0; }
+  .nl-table .t-n { grid-area: n; font-size: 16px; font-weight: 600; }
+  .nl-table .t-w { grid-area: w; font-size: 13px; color: #5E7389; }
+  .nl-table .t-p { grid-area: p; font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600; color: var(--n); text-align: right; }
+  .nl-table .th { display: none; }
+  @media (min-width: 700px) {
+    .nl-bread-ph { gap: 18px; }
+    .nl-table li { grid-template-columns: 1fr 140px 110px; grid-template-areas: "n w p"; padding: 14px 26px; }
+    .nl-table .t-w { font-size: 14px; }
+    .nl-table li.th { display: grid; background: var(--g-soft); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--m); font-weight: 600; padding-top: 11px; padding-bottom: 11px; }
+    .nl-table li.th span:last-child { text-align: right; }
+  }
+
+  /* horaires */
+  .nl-hours { background: var(--g-soft); }
+  .nl-days { display: grid; gap: 14px; }
+  .nl-day { background: var(--s); border-radius: 2px; padding: 22px; }
+  .nl-day h3 { font-size: 30px; margin: 0 0 8px; }
+  .nl-day .row { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 11px 0; border-top: 1px solid rgba(37,61,85,0.14); font-size: 14.5px; }
+  .nl-day .row b { font-weight: 600; text-align: right; }
+  .nl-day .row .closed { color: var(--w); }
+  @media (min-width: 700px) { .nl-days { grid-template-columns: 1fr 1fr; gap: 20px; } }
+
+  /* contact final */
+  .nl-final { background: var(--n); color: var(--s); text-align: center; padding: 64px 0; }
+  .nl-final h2 { color: var(--s); font-size: clamp(34px, 7vw, 52px); line-height: 1.05; margin: 0 0 12px; }
+  .nl-final p { font-size: 14.5px; line-height: 1.7; color: #D5E4EE; margin: 0 0 22px; }
+  .nl-final .big { display: inline-block; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: clamp(38px, 9vw, 60px); color: var(--s); text-decoration: none; border-bottom: 1px solid var(--g); margin-bottom: 26px; }
+  .nl-final .addr { font-size: 13.5px; color: #B7CAD8; margin: 0; }
 </style>
 </head>
 <body>
@@ -400,6 +550,7 @@
   </div>
   <nav class="mm-nav">
     <a href="#home" data-nav="home">Accueil</a>
+    <a href="#noel" data-nav="noel" class="mm-noel" data-noel>Noël 2026</a>
     <a href="#maison" data-nav="maison">Notre Histoire : Aux Plaisirs des Clayes</a>
     <a href="#produits" data-nav="produits">Produits</a>
     <a href="#boutique" data-nav="boutique">Boutique</a>
@@ -431,6 +582,19 @@
         <div class="open-status" id="openStatus"><span class="dot"></span><span class="status-text">—</span></div>
       </div>
     </div>
+
+    <!-- teaser Noël (masqué automatiquement après les fêtes) -->
+    <section class="noel-teaser" data-noel aria-label="Collection de Noël">
+      <a href="#noel" data-nav="noel" class="nt-card">
+        <div class="nt-photo"><img src="noel-signature.png" alt="La Bûche Signature Poire &amp; Caramel" loading="lazy"></div>
+        <div class="nt-copy">
+          <p class="nt-eyebrow">Collection de Noël 2026</p>
+          <h2>Joyeuses Fêtes</h2>
+          <p class="nt-text">Bûches, plateaux de fêtes et pains spéciaux. Commandes par téléphone jusqu’au dimanche 20 décembre, 13h.</p>
+          <span class="nt-btn">Découvrir la collection →</span>
+        </div>
+      </a>
+    </section>
 
     <!-- carousel nouveautés -->
     <section class="news-section" aria-label="Nouveautés">
@@ -1859,6 +2023,176 @@
     </div>
   </section>
 
+  <!-- ===== NOËL ===== -->
+  <section class="page" data-page="noel">
+   <div class="nl" data-noel>
+
+    <div class="nl-hero">
+      <div class="nl-in">
+        <div>
+          <p class="nl-kicker">Noël au cœur des montagnes</p>
+          <h1>Joyeuses Fêtes</h1>
+          <p class="nl-sub">Notre collection 2026</p>
+          <p class="nl-lead">Bûches, plateaux de fêtes, douceurs sucrées et salées, pains spéciaux : toute notre collection de Noël, faite maison aux Clayes-sous-Bois.</p>
+          <div class="nl-cta">
+            <a href="tel:0130555394" class="nl-btn">Commander : 01 30 55 53 94</a>
+            <a href="#noel-buches" data-nav-anchor="noel:noel-buches" class="nl-link">Voir la collection</a>
+          </div>
+        </div>
+        <figure class="nl-sign">
+          <div class="ph"><img src="noel-signature.png" alt="La Bûche Signature Poire &amp; Caramel" loading="eager"></div>
+          <figcaption>
+            <span class="nm">La Bûche Signature</span>
+            <span class="sv">Poire &amp; Caramel</span>
+            <span class="pr">4 à 5 personnes · 35,00 €</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="nl-order">
+      <div class="nl-in">
+        <p class="nl-kicker">Commandes de fêtes</p>
+        <h2>Pensez à commander pour vos fêtes !</h2>
+        <div class="nl-dl">
+          <div><span class="lb">Commandes de Noël</span><span class="dt">Dimanche 20 décembre</span><span class="hr">Dernier délai à 13h00</span></div>
+          <div><span class="lb">Commandes du Nouvel An</span><span class="dt">Dimanche 27 décembre</span><span class="hr">Dernier délai à 13h00</span></div>
+        </div>
+        <p class="tel-line">Commandes uniquement par téléphone<br><a href="tel:0130555394">01 30 55 53 94</a></p>
+      </div>
+    </div>
+
+    <section id="noel-buches" class="nl-sec">
+      <div class="nl-in">
+        <p class="nl-kicker">Nos bûches pâtissières</p>
+        <h2 class="nl-h2">Quatre parfums</h2>
+        <p class="nl-intro">Praliné, chocolat, fruits rouges ou exotique : le même tarif pour les quatre bûches.</p>
+        <div class="nl-grid4">
+          <div class="nl-card"><div class="ph"><img src="noel-bueche-praline.png" alt="Bûche Praliné" loading="lazy"></div><h3>Bûche Praliné</h3></div>
+          <div class="nl-card"><div class="ph"><img src="noel-bueche-chocolat.png" alt="Bûche Chocolat" loading="lazy"></div><h3>Bûche Chocolat</h3></div>
+          <div class="nl-card"><div class="ph"><img src="noel-bueche-fruits-rouges.png" alt="Bûche Fruits Rouges" loading="lazy"></div><h3>Bûche Fruits Rouges</h3></div>
+          <div class="nl-card"><div class="ph"><img src="noel-bueche-exotique.png" alt="Bûche Exotique" loading="lazy"></div><h3>Bûche Exotique</h3></div>
+        </div>
+        <div class="nl-prices">
+          <div class="pl">
+            <h3>Tarifs des quatre parfums</h3>
+            <p class="sm">Individuelle, 4 à 5 ou 6 à 7 personnes.</p>
+          </div>
+          <div>
+            <div class="nl-prow"><span>Individuelle</span><b>6,00 €</b></div>
+            <div class="nl-prow"><span>4 à 5 personnes</span><b>28,00 €</b></div>
+            <div class="nl-prow"><span>6 à 7 personnes</span><b>38,00 €</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="nl-sec nl-ice">
+      <div class="nl-in">
+        <div class="ph"><img src="noel-buches-glacees.png" alt="Nos trois bûches glacées" loading="lazy"></div>
+        <div>
+          <p class="nl-kicker">Nos bûches glacées</p>
+          <h2 class="nl-h2">Trois parfums, un seul tarif</h2>
+          <p class="nl-intro">Pour terminer le repas en fraîcheur. Une seule taille, pour 5 à 6 personnes.</p>
+          <ul class="nl-flavors">
+            <li>Poire &amp; Caramel</li>
+            <li>Framboise &amp; Cassis</li>
+            <li>Vanille &amp; Chocolat</li>
+          </ul>
+          <div class="nl-pricetag"><b>28,00 €</b><span>la bûche glacée · 5 à 6 personnes</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="nl-sec">
+      <div class="nl-in">
+        <p class="nl-kicker">Nos délices sucrés</p>
+        <h2 class="nl-h2">Pour accompagner le dessert</h2>
+        <p class="nl-intro">Un plateau de petits fours frais et nos boîtes de macarons.</p>
+        <div class="nl-items">
+          <div class="nl-item"><div class="ph"><img src="Petits fours sucre.png" alt="Plateau de petits fours frais sucrés" loading="lazy"></div><div class="tx"><h3>Plateau de petits fours frais sucrés</h3><p class="dsc">Un assortiment sucré pour vos réceptions.</p><div class="pr"><span>20 pièces</span><b>22,00 €</b></div></div></div>
+          <div class="nl-item"><div class="ph"><img src="grande-boite-de-macaron.png" alt="Grande boîte de macarons" loading="lazy"></div><div class="tx"><h3>Grande boîte de macarons</h3><p class="dsc">Un assortiment de nos macarons du moment.</p><div class="pr"><span>15 pièces</span><b>17,00 €</b></div></div></div>
+          <div class="nl-item"><div class="ph"><img src="petite-boite-de-macarons.png" alt="Petite boîte de macarons" loading="lazy"></div><div class="tx"><h3>Petite boîte de macarons</h3><p class="dsc">Un assortiment de nos macarons du moment.</p><div class="pr"><span>8 pièces</span><b>10,00 €</b></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="nl-sec nl-salty">
+      <div class="nl-in">
+        <p class="nl-kicker">Nos délices salés</p>
+        <h2 class="nl-h2">Pour l’apéritif</h2>
+        <p class="nl-intro">À partager autour de la table des fêtes.</p>
+        <div class="nl-items two">
+          <div class="nl-item"><div class="tx"><h3>Brochette de pains surprise</h3><div class="pr"><span>9 pièces</span><b>10,00 €</b></div></div></div>
+          <div class="nl-item"><div class="tx"><h3>Plateau de petits fours chauds</h3>
+            <ul class="nl-chips"><li>Mini-quiches</li><li>Mini-pizzas</li><li>Mini croque-monsieur</li><li>Feuilletés saucisse</li><li>Feuilletés viande</li><li>Gougères</li></ul>
+            <div class="pr"><span>32 pièces</span><b>28,00 €</b></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="nl-sec">
+      <div class="nl-in">
+        <p class="nl-kicker">Nos pains spéciaux</p>
+        <h2 class="nl-h2">Les pains de fêtes</h2>
+        <p class="nl-intro">Nos pains aux fruits, aux graines et aux épices, pour la table de Noël.</p>
+        <div class="nl-bread-ph">
+          <figure><div class="ph"><img src="noel-pain-bucheron.png" alt="Le Bûcheron" loading="lazy"></div><figcaption>Le Bûcheron</figcaption></figure>
+          <figure><div class="ph"><img src="noel-pain-seigle-citron.png" alt="Pain seigle citron" loading="lazy"></div><figcaption>Seigle citron</figcaption></figure>
+          <figure><div class="ph"><img src="noel-pain-ecureuil.png" alt="L’Écureuil" loading="lazy"></div><figcaption>L’Écureuil</figcaption></figure>
+        </div>
+        <ul class="nl-table">
+          <li class="th"><span>Produit</span><span>Poids</span><span>Prix</span></li>
+          <li><span class="t-n">Pain de seigle</span><span class="t-w">350 g</span><span class="t-p">2,80 €</span></li>
+          <li><span class="t-n">Pain seigle citron</span><span class="t-w">350 g</span><span class="t-p">3,50 €</span></li>
+          <li><span class="t-n">Pain complet</span><span class="t-w">350 g</span><span class="t-p">2,80 €</span></li>
+          <li><span class="t-n">Pain châtaigne figue</span><span class="t-w">350 g</span><span class="t-p">5,30 €</span></li>
+          <li><span class="t-n">Pain 7 céréales, noix et noisettes</span><span class="t-w">350 g</span><span class="t-p">4,60 €</span></li>
+          <li><span class="t-n">L’Écureuil</span><span class="t-w">350 g</span><span class="t-p">3,50 €</span></li>
+          <li><span class="t-n">Pain d’épices</span><span class="t-w">350 g</span><span class="t-p">3,50 €</span></li>
+          <li><span class="t-n">Pain de campagne</span><span class="t-w">500 g</span><span class="t-p">2,80 €</span></li>
+          <li><span class="t-n">Le Bûcheron</span><span class="t-w">500 g</span><span class="t-p">4,50 €</span></li>
+          <li><span class="t-n">Pain de mie</span><span class="t-w">300 g</span><span class="t-p">2,50 €</span></li>
+          <li><span class="t-n">Brioche gourmande</span><span class="t-w">300 g</span><span class="t-p">4,50 €</span></li>
+          <li><span class="t-n">Pain individuel tradition</span><span class="t-w">À la pièce</span><span class="t-p">0,40 €</span></li>
+          <li><span class="t-n">Pain individuel aux graines</span><span class="t-w">À la pièce</span><span class="t-p">0,50 €</span></li>
+          <li><span class="t-n">Panettone</span><span class="t-w">400 g</span><span class="t-p">14,00 €</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="nl-sec nl-hours">
+      <div class="nl-in">
+        <p class="nl-kicker">Informations pratiques</p>
+        <h2 class="nl-h2">Horaires exceptionnels des fêtes</h2>
+        <p class="nl-intro">Les autres jours, nos horaires habituels s’appliquent.</p>
+        <div class="nl-days">
+          <div class="nl-day">
+            <h3>Noël</h3>
+            <div class="row"><span>Jeudi 24 décembre 2026</span><b>7h00 – 17h00</b></div>
+            <div class="row"><span>Vendredi 25 décembre 2026</span><b class="closed">Fermé</b></div>
+          </div>
+          <div class="nl-day">
+            <h3>Nouvel An</h3>
+            <div class="row"><span>Jeudi 31 décembre 2026</span><b>7h00 – 17h00</b></div>
+            <div class="row"><span>Vendredi 1er janvier 2027</span><b class="closed">Fermé</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="nl-final">
+      <div class="nl-in">
+        <h2>Commandez dès maintenant</h2>
+        <p>Dernier délai : dimanche 20 décembre à 13h00 pour Noël, dimanche 27 décembre à 13h00 pour le Nouvel An.<br>Commandes uniquement par téléphone.</p>
+        <a href="tel:0130555394" class="big">01 30 55 53 94</a>
+        <p class="addr">Aux Plaisirs des Clayes · 119 rue Henri Prou, 78340 Les Clayes-sous-Bois</p>
+      </div>
+    </section>
+
+   </div>
+  </section>
+
 </main>
 
 <footer class="site-footer">
@@ -1869,6 +2203,7 @@
     </div>
     <div class="footer-nav">
       <a href="#home" data-nav="home">Accueil</a>
+      <a href="#noel" data-nav="noel" data-noel>Noël 2026</a>
       <a href="#maison" data-nav="maison">Notre Histoire : Aux Plaisirs des Clayes</a>
       <a href="#produits" data-nav="produits">Produits</a>
       <a href="#boutique" data-nav="boutique">Boutique</a>
@@ -1896,6 +2231,7 @@
     home: { title: "Aux Plaisirs des Clayes – Boulangerie-Pâtisserie artisanale aux Clayes-sous-Bois", description: "Boulangerie-pâtisserie artisanale familiale aux Clayes-sous-Bois (Yvelines). Pain, pâtisserie, viennoiserie et snacking faits maison. Appelez pour commander." },
     maison: { title: "Notre histoire – Boulangerie-Pâtisserie familiale aux Clayes-sous-Bois", description: "Découvrez l'histoire et le savoir-faire familial d'Aux Plaisirs des Clayes, boulangerie-pâtisserie artisanale aux Clayes-sous-Bois, Yvelines." },
     produits: { title: "Pain, Pâtisserie, Snacking & Événements – Les Clayes-sous-Bois", description: "Pain artisanal, pâtisserie signature, viennoiserie, snacking et créations pour événements (pièces montées, number cakes) aux Clayes-sous-Bois." },
+    noel: { title: "Noël 2026 – Bûches, plateaux de fêtes et pains spéciaux – Les Clayes-sous-Bois", description: "Collection de Noël 2026 d'Aux Plaisirs des Clayes : bûches pâtissières et glacées, Bûche Signature Poire & Caramel, petits fours, macarons, pains spéciaux. Commandes par téléphone." },
     boutique: { title: "Notre boutique aux Clayes-sous-Bois – Adresse & Horaires", description: "Boulangerie-pâtisserie artisanale au 119 rue Henri Prou, 78340 Les Clayes-sous-Bois. Horaires, accès et parking." },
     contact: { title: "Contact – Aux Plaisirs des Clayes, Les Clayes-sous-Bois", description: "Contactez notre boulangerie-pâtisserie artisanale aux Clayes-sous-Bois : téléphone, email, réseaux sociaux et formulaire de contact." }
   };
@@ -1918,7 +2254,11 @@
     tag.setAttribute('content', meta.description);
   }
 
+  var NOEL_OVER = new Date().getTime() >= new Date(2027, 0, 3).getTime();
+  if (NOEL_OVER) document.documentElement.classList.add('noel-over');
+
   function showPage(page) {
+    if (page === 'noel' && NOEL_OVER) page = 'home';
     pages.forEach(function (sec) {
       sec.classList.toggle('active', sec.getAttribute('data-page') === page);
     });
@@ -1948,6 +2288,7 @@
     var raw = (window.location.hash || '#home').slice(1);
     if (!raw) return { page: 'home' };
     if (PAGES.indexOf(raw) !== -1) return { page: raw };
+    if (raw.indexOf('noel-') === 0) return { page: 'noel', anchor: raw };
     // anchor-only hash (e.g. #pain) -> stay on produits
     return { page: 'produits', anchor: raw };
   }
@@ -1997,7 +2338,13 @@
       var day = now.getDay(); // 0 = Sunday ... 6 = Saturday
       var hours = now.getHours() + now.getMinutes() / 60;
       var isOpen, label;
-      if (day === 1) {
+      var key = now.getFullYear() + '-' + (now.getMonth() + 1) + '-' + now.getDate();
+      var HOLIDAYS = { '2026-12-24': 17, '2026-12-25': 0, '2026-12-31': 17, '2027-1-1': 0 };
+      if (HOLIDAYS.hasOwnProperty(key)) {
+        var closeAt = HOLIDAYS[key];
+        if (!closeAt) { isOpen = false; label = 'Fermé aujourd’hui (jour férié)'; }
+        else { isOpen = hours >= 7 && hours < closeAt; label = isOpen ? 'Ouvert · ferme à ' + closeAt + 'h00' : 'Fermé actuellement'; }
+      } else if (day === 1) {
         isOpen = false;
         label = 'Fermé aujourd’hui (lundi)';
       } else if (day === 0) {

@@ -479,6 +479,10 @@
   .nl-card .ph { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 999px 999px 22px 22px; background: var(--g-soft); }
   .nl-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .nl-card h3 { font-size: 24px; line-height: 1.1; margin: 12px 0 0; text-align: center; }
+  .nl-pairs { display: grid; grid-template-columns: 1fr; gap: 34px 24px; }
+  .nl-pairs .pp { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .nl-pairs .nl-card h3 { font-size: 28px; }
+  @media (min-width: 860px) { .nl-pairs { grid-template-columns: 1fr 1fr; gap: 44px 32px; } .nl-pairs .pp { gap: 14px; } }
   .nl-prices { background: var(--c); border-radius: 26px; padding: 26px 24px; margin-top: 30px; }
   .nl-prices h3 { font-size: 28px; margin: 0 0 4px; }
   .nl-prices p.sm { font-size: 13px; color: #6B5642; margin: 0 0 14px; }
@@ -2114,12 +2118,12 @@
       <div class="nl-in">
         <p class="nl-kicker">Nos bûches pâtissières</p>
         <h2 class="nl-h2">Quatre parfums</h2>
-        <p class="nl-intro">Praliné, chocolat, fruits rouges ou exotique : le même tarif pour les quatre bûches.</p>
-        <div class="nl-grid4">
-          <div class="nl-card"><div class="ph"><img src="noel-bueche-praline.png" alt="Bûche Praliné" loading="lazy"></div><h3>Bûche Praliné</h3></div>
-          <div class="nl-card"><div class="ph"><img src="noel-bueche-chocolat.png" alt="Bûche Chocolat" loading="lazy"></div><h3>Bûche Chocolat</h3></div>
-          <div class="nl-card"><div class="ph"><img src="noel-bueche-fruits-rouges.png" alt="Bûche Fruits Rouges" loading="lazy"></div><h3>Bûche Fruits Rouges</h3></div>
-          <div class="nl-card"><div class="ph"><img src="noel-bueche-exotique.png" alt="Bûche Exotique" loading="lazy"></div><h3>Bûche Exotique</h3></div>
+        <p class="nl-intro">Chaque bûche entière et à la coupe. Le même tarif pour les quatre parfums.</p>
+        <div class="nl-pairs">
+          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-praline.png" alt="Bûche Praliné" loading="lazy"></div><div class="ph"><img src="noel-decoupe-praline.png" alt="Coupe de la bûche praliné" loading="lazy"></div></div><h3>Bûche Praliné</h3></div>
+          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-chocolat.png" alt="Bûche Chocolat" loading="lazy"></div><div class="ph"><img src="noel-decoupe-chocolat.png" alt="Coupe de la bûche chocolat" loading="lazy"></div></div><h3>Bûche Chocolat</h3></div>
+          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-fruits-rouges.png" alt="Bûche Fruits Rouges" loading="lazy"></div><div class="ph"><img src="noel-decoupe-fruits-rouges.png" alt="Coupe de la bûche fruits rouges" loading="lazy"></div></div><h3>Bûche Fruits Rouges</h3></div>
+          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-exotique.png" alt="Bûche Exotique" loading="lazy"></div><div class="ph"><img src="noel-decoupe-exotique.png" alt="Coupe de la bûche exotique" loading="lazy"></div></div><h3>Bûche Exotique</h3></div>
         </div>
         <div class="nl-prices">
           <div class="pl">
@@ -2131,20 +2135,6 @@
             <div class="nl-prow"><span>4 à 5 personnes</span><b>28,00 €</b></div>
             <div class="nl-prow"><span>6 à 7 personnes</span><b>38,00 €</b></div>
           </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="nl-sec nl-warm">
-      <div class="nl-in">
-        <p class="nl-kicker">À l’intérieur</p>
-        <h2 class="nl-h2">Un cœur gourmand</h2>
-        <p class="nl-intro">Chaque bûche se découvre à la coupe : biscuit, crémeux et croustillant.</p>
-        <div class="nl-grid4">
-          <div class="nl-card"><div class="ph"><img src="noel-decoupe-praline.png" alt="Coupe de la bûche Praliné" loading="lazy"></div><h3>Praliné</h3></div>
-          <div class="nl-card"><div class="ph"><img src="noel-decoupe-chocolat.png" alt="Coupe de la bûche Chocolat" loading="lazy"></div><h3>Chocolat</h3></div>
-          <div class="nl-card"><div class="ph"><img src="noel-decoupe-fruits-rouges.png" alt="Coupe de la bûche Fruits Rouges" loading="lazy"></div><h3>Fruits Rouges</h3></div>
-          <div class="nl-card"><div class="ph"><img src="noel-decoupe-exotique.png" alt="Coupe de la bûche Exotique" loading="lazy"></div><h3>Exotique</h3></div>
         </div>
       </div>
     </section>

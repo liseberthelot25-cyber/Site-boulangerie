@@ -382,7 +382,7 @@
   .noel-over [data-noel] { display: none !important; }
   .mm-nav a.mm-noel { color: #B9D9E8; }
   .noel-teaser { padding: 48px 20px 0; max-width: 1100px; margin: 0 auto; }
-  .nt-card { display: grid; grid-template-columns: 1fr; background: #253D55; color: #F5F8FA; text-decoration: none; border-radius: 2px; overflow: hidden; }
+  .nt-card { display: grid; grid-template-columns: 1fr; background: #253D55; color: #F5F8FA; text-decoration: none; border-radius: 28px; overflow: hidden; }
   .nt-photo { aspect-ratio: 1 / 1; overflow: hidden; background: #547A97; }
   .nt-photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 45%; display: block; transition: transform 0.6s ease; }
   .nt-card:hover .nt-photo img { transform: scale(1.04); }
@@ -401,6 +401,13 @@
 
   .nl { --g: #B9D9E8; --g-soft: #DCECF4; --m: #547A97; --n: #253D55; --s: #F5F8FA; --c: #E7D9C6; --w: #88674D; background: var(--s); color: var(--n); font-family: 'Manrope', sans-serif; }
   .nl h1, .nl h2, .nl h3 { font-family: 'Cormorant Garamond', 'Instrument Serif', serif; font-weight: 600; color: var(--n); }
+  .nl-sec, .nl-order, .nl-final { position: relative; }
+  .nl-sec { background: var(--s); }
+  .nl-sec::before, .nl-order::before, .nl-final::before {
+    content: ""; position: absolute; left: 0; right: 0; top: -39px; height: 40px; background: inherit; pointer-events: none;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 40' preserveAspectRatio='none'%3E%3Cpath d='M0 40V24C150 2 300 2 450 20c150 18 300 18 450-4 150-22 250-12 300 4V40z'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 40' preserveAspectRatio='none'%3E%3Cpath d='M0 40V24C150 2 300 2 450 20c150 18 300 18 450-4 150-22 250-12 300 4V40z'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat;
+  }
   .nl-in { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
   .nl-sec { padding: 64px 0; }
   .nl-kicker { font-size: 10.5px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--m); margin: 0 0 10px; font-weight: 600; }
@@ -418,7 +425,7 @@
   .nl-lead { font-size: 15px; line-height: 1.7; color: #3F5870; margin: 0 0 26px; max-width: 430px; }
   .nl-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 24px; }
   .nl-sign { margin: 0; max-width: 460px; justify-self: center; width: 100%; }
-  .nl-sign .ph { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 2px; background: var(--g); }
+  .nl-sign .ph { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 999px 999px 28px 28px; background: var(--g); }
   .nl-sign img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .nl-sign figcaption { padding: 18px 4px 0; text-align: center; }
   .nl-sign .nm { display: block; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 32px; line-height: 1.05; color: var(--n); }
@@ -435,7 +442,7 @@
   .nl-order .nl-kicker { color: var(--g); }
   .nl-order h2 { color: var(--s); font-size: clamp(30px, 6vw, 42px); line-height: 1.05; margin: 0 0 24px; }
   .nl-dl { display: grid; gap: 14px; margin-bottom: 26px; }
-  .nl-dl > div { border: 1px solid rgba(185,217,232,0.45); border-radius: 2px; padding: 18px 20px; }
+  .nl-dl > div { border: 1px solid rgba(185,217,232,0.45); border-radius: 22px; padding: 18px 20px; }
   .nl-dl .lb { display: block; font-size: 10.5px; letter-spacing: 2px; text-transform: uppercase; color: var(--g); margin-bottom: 6px; font-weight: 600; }
   .nl-dl .dt { display: block; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 30px; line-height: 1.1; color: var(--s); }
   .nl-dl .hr { display: block; font-size: 14px; color: #D5E4EE; margin-top: 4px; }
@@ -445,10 +452,10 @@
 
   /* bûches */
   .nl-grid4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px 14px; }
-  .nl-card .ph { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 2px; background: var(--g-soft); }
+  .nl-card .ph { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 999px 999px 22px 22px; background: var(--g-soft); }
   .nl-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .nl-card h3 { font-size: 24px; line-height: 1.1; margin: 12px 0 0; text-align: center; }
-  .nl-prices { background: var(--c); border-radius: 2px; padding: 26px 24px; margin-top: 30px; }
+  .nl-prices { background: var(--c); border-radius: 26px; padding: 26px 24px; margin-top: 30px; }
   .nl-prices h3 { font-size: 28px; margin: 0 0 4px; }
   .nl-prices p.sm { font-size: 13px; color: #6B5642; margin: 0 0 14px; }
   .nl-prow { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 12px 0; border-top: 1px solid rgba(136,103,77,0.3); }
@@ -463,7 +470,7 @@
   /* glacées */
   .nl-ice { background: var(--g-soft); }
   .nl-ice .nl-in { display: grid; gap: 30px; }
-  .nl-ice .ph { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 2px; background: var(--g); max-width: 460px; width: 100%; justify-self: center; }
+  .nl-ice .ph { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 999px 999px 28px 28px; background: var(--g); max-width: 460px; width: 100%; justify-self: center; }
   .nl-ice img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .nl-flavors { list-style: none; padding: 0; margin: 0 0 22px; }
   .nl-flavors li { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 28px; padding: 10px 0; border-top: 1px solid rgba(37,61,85,0.2); }
@@ -475,7 +482,7 @@
 
   /* délices (sucrés + salés) */
   .nl-items { display: grid; gap: 16px; }
-  .nl-item { background: #fff; border-radius: 2px; overflow: hidden; border: 1px solid rgba(37,61,85,0.1); }
+  .nl-item { background: #fff; border-radius: 24px; overflow: hidden; border: 1px solid rgba(37,61,85,0.1); }
   .nl-item .ph { aspect-ratio: 4 / 3; overflow: hidden; background: var(--g-soft); }
   .nl-item .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .nl-item .tx { padding: 20px 22px 22px; }
@@ -493,10 +500,10 @@
   .nl-bread-ph, .nl-table { max-width: 860px; }
   .nl-bread-ph { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 30px; }
   .nl-bread-ph figure { margin: 0; }
-  .nl-bread-ph .ph { aspect-ratio: 1 / 1; overflow: hidden; border-radius: 2px; background: var(--c); }
+  .nl-bread-ph .ph { aspect-ratio: 1 / 1; overflow: hidden; border-radius: 50%; background: var(--c); }
   .nl-bread-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .nl-bread-ph figcaption { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 19px; text-align: center; margin-top: 8px; }
-  .nl-table { list-style: none; padding: 0; margin: 0; background: #fff; border: 1px solid rgba(37,61,85,0.12); border-radius: 2px; }
+  .nl-table { list-style: none; padding: 0; margin: 0; background: #fff; border: 1px solid rgba(37,61,85,0.12); border-radius: 22px; overflow: hidden; }
   .nl-table li { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "n p" "w p"; column-gap: 14px; align-items: center; padding: 14px 20px; border-top: 1px solid rgba(37,61,85,0.1); }
   .nl-table li:first-child { border-top: 0; }
   .nl-table .t-n { grid-area: n; font-size: 16px; font-weight: 600; }
@@ -514,7 +521,7 @@
   /* horaires */
   .nl-hours { background: var(--g-soft); }
   .nl-days { display: grid; gap: 14px; }
-  .nl-day { background: var(--s); border-radius: 2px; padding: 22px; }
+  .nl-day { background: var(--s); border-radius: 24px; padding: 22px; }
   .nl-day h3 { font-size: 30px; margin: 0 0 8px; }
   .nl-day .row { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 11px 0; border-top: 1px solid rgba(37,61,85,0.14); font-size: 14.5px; }
   .nl-day .row b { font-weight: 600; text-align: right; }

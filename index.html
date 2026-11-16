@@ -431,7 +431,20 @@
     .hn-scene { margin-top: 26px; }
   }
 
-  /* --- page Noël --- */
+
+  /* --- accueil Noël : raccourcis + légende signature --- */
+  .hn-cap { position: relative; z-index: 5; margin: 0 auto; max-width: 200px; padding: 6px 0 30px; font-size: 14px; line-height: 1.6; color: var(--brown); }
+  .hn-cap b { font-family: 'Playfair Display', serif; font-size: 17px; font-weight: 700; }
+  .hn-cap span { display: inline-block; margin-top: 6px; font-size: 12.5px; font-weight: 700; color: #F6EDE3; background: var(--brown); border-radius: 18px; padding: 6px 14px; }
+  .hero-noel .hn-scene { margin-bottom: 0; }
+  .nl-jump { position: sticky; top: 76px; z-index: 40; display: flex; gap: 8px; overflow-x: auto; padding: 10px 20px; background: var(--cream); border-bottom: 1px solid var(--border); scrollbar-width: none; justify-content: flex-start; }
+  .nl-jump::-webkit-scrollbar { display: none; }
+  .nl-jump a { flex: none; font-size: 13px; font-weight: 600; color: var(--brown); text-decoration: none; background: var(--beige); border: 1px solid var(--border); border-radius: 18px; padding: 8px 15px; }
+  .nl-jump a:hover { background: var(--tan-lighter); }
+  @media (min-width: 860px) { .nl-jump { justify-content: center; } }
+  .nl-order, .nl-sec { scroll-margin-top: 130px; }
+
+  /* --- sections Noël --- */
   .nl { --s: #E9D9CA; --s2: #F1E6DB; --n: #4E2916; --m: #7A503A; --gold: #D9A94A; --card: #F4EBE1; --line: rgba(78,41,22,0.16); background: var(--s); color: var(--n); font-family: 'Manrope', sans-serif; font-variant-numeric: lining-nums; }
   .nl h1, .nl h2, .nl h3 { font-family: 'Playfair Display', 'Instrument Serif', serif; font-weight: 500; color: var(--n); }
   .nl-sec, .nl-order, .nl-final { position: relative; overflow: hidden; }
@@ -590,7 +603,7 @@
   </div>
   <nav class="mm-nav">
     <a href="#home" data-nav="home">Accueil</a>
-    <a href="#noel" data-nav="noel" class="mm-noel" data-noel>Noël 2026</a>
+    <a href="#noel-buches" data-nav-anchor="home:noel-buches" class="mm-noel" data-noel>La collection de Noël</a>
     <a href="#maison" data-nav="maison">Notre Histoire : Aux Plaisirs des Clayes</a>
     <a href="#produits" data-nav="produits">Produits</a>
     <a href="#boutique" data-nav="boutique">Boutique</a>
@@ -619,15 +632,182 @@
           <p class="hn-sub">Notre collection 2026</p>
           <p class="hn-lead">Bûches, plateaux de fêtes, douceurs et pains spéciaux, faits maison. Commandes par téléphone jusqu’au dimanche 20 décembre, 13h.</p>
           <div class="hn-cta">
-            <a href="#noel" data-nav="noel" class="nl-btn">Découvrir la collection</a>
+            <a href="#noel-buches" data-nav-anchor="home:noel-buches" class="nl-btn">Découvrir la collection</a>
             <a href="tel:0130555394" class="nl-link">Commander : 01 30 55 53 94</a>
           </div>
           <div class="open-status"><span class="dot"></span><span class="status-text">—</span></div>
         </div>
       </div>
       <div class="hn-scene"><img class="hn-buche" src="noel-deco-buche.png" alt="La Bûche Signature Poire &amp; Caramel" loading="eager"></div>
+      <p class="hn-cap"><b>La signature</b><br>Poire &amp; caramel, beurre salé<br><span>4 à 5 personnes · 35,00 €</span></p>
       <img class="dc-tree l" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree l2 sm flip" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r2 sm" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy">
     </div>
+    <div class="nl" data-noel>
+    <nav class="nl-jump" aria-label="La collection de Noël">
+      <a href="#noel-commandes" data-nav-anchor="home:noel-commandes">Commander</a>
+      <a href="#noel-buches" data-nav-anchor="home:noel-buches">Bûches</a>
+      <a href="#noel-glacees" data-nav-anchor="home:noel-glacees">Glacées</a>
+      <a href="#noel-sucres" data-nav-anchor="home:noel-sucres">Sucré</a>
+      <a href="#noel-sales" data-nav-anchor="home:noel-sales">Salé</a>
+      <a href="#noel-pains" data-nav-anchor="home:noel-pains">Pains</a>
+      <a href="#noel-horaires" data-nav-anchor="home:noel-horaires">Horaires</a>
+    </nav>
+
+    <div id="noel-commandes" class="nl-order">
+      <div class="dc-garland" aria-hidden="true"></div>
+      <div class="nl-in">
+        <p class="nl-kicker">Commandes de fêtes</p>
+        <h2>Pensez à commander pour vos fêtes !</h2>
+        <div class="nl-dl">
+          <div><span class="lb">Commandes de Noël</span><span class="dt">Dimanche 20 décembre</span><span class="hr">Dernier délai à 13h00</span></div>
+          <div><span class="lb">Commandes du Nouvel An</span><span class="dt">Dimanche 27 décembre</span><span class="hr">Dernier délai à 13h00</span></div>
+        </div>
+        <p class="tel-line">Commandes uniquement par téléphone<br><a href="tel:0130555394">01 30 55 53 94</a></p>
+      </div>
+    </div>
+
+    <section id="noel-buches" class="nl-sec">
+      <div class="nl-in">
+        <h2 class="nl-h2">Nos <b>bûches</b></h2>
+        <p class="nl-intro">À commander avant le 20 décembre 13h00. Chaque bûche est présentée entière et à la coupe, au même tarif pour les quatre parfums.</p>
+        <div class="nl-pairs">
+          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-praline.png" alt="Bûche Praliné" loading="lazy"></div><div class="ph"><img src="noel-decoupe-praline.png" alt="Coupe de la bûche praliné" loading="lazy"></div></div><h3>Bûche Praliné</h3></div>
+          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-chocolat.png" alt="Bûche Chocolat" loading="lazy"></div><div class="ph"><img src="noel-decoupe-chocolat.png" alt="Coupe de la bûche chocolat" loading="lazy"></div></div><h3>Bûche Chocolat</h3></div>
+          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-fruits-rouges.png" alt="Bûche Fruits Rouges" loading="lazy"></div><div class="ph"><img src="noel-decoupe-fruits-rouges.png" alt="Coupe de la bûche fruits rouges" loading="lazy"></div></div><h3>Bûche Fruits Rouges</h3></div>
+          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-exotique.png" alt="Bûche Exotique" loading="lazy"></div><div class="ph"><img src="noel-decoupe-exotique.png" alt="Coupe de la bûche exotique" loading="lazy"></div></div><h3>Bûche Exotique</h3></div>
+        </div>
+        <div class="nl-prices">
+          <div class="pl">
+            <h3>Tarifs des quatre parfums</h3>
+            <p class="sm">Individuelle, 4 à 5 ou 6 à 7 personnes.</p>
+          </div>
+          <div>
+            <div class="nl-prow"><span>Individuelle</span><b>6,00 €</b></div>
+            <div class="nl-prow"><span>4 à 5 personnes</span><b>28,00 €</b></div>
+            <div class="nl-prow"><span>6 à 7 personnes</span><b>38,00 €</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="nl-sec alt nl-indiv">
+      <div class="nl-in">
+        <div class="ph"><img src="noel-buchettes-mini.png" alt="Les bûchettes individuelles" loading="lazy"></div>
+        <div>
+          <h2 class="nl-h2">Les <b>bûchettes</b> individuelles</h2>
+          <p class="nl-intro">Praliné, chocolat, fruits rouges et exotique, en format individuel.</p>
+          <div class="nl-pricetag"><b>6,00 €</b><span>la bûchette individuelle</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="noel-glacees" class="nl-sec nl-ice">
+      <img class="dc-cone" src="noel-deco-pomme-de-pin.png" alt="" aria-hidden="true" loading="lazy">
+      <div class="nl-in">
+        <div class="ph"><img src="noel-buches-glacees.png" alt="Nos trois bûches glacées" loading="lazy"></div>
+        <div>
+          <h2 class="nl-h2 nl-big">Nos <b>bûches glacées</b></h2>
+          <p class="nl-intro">Pour terminer le repas en fraîcheur. Une seule taille, pour 5 à 6 personnes.</p>
+          <ul class="nl-flavors">
+            <li>Poire &amp; Caramel</li>
+            <li>Framboise &amp; Cassis</li>
+            <li>Vanille &amp; Chocolat</li>
+          </ul>
+          <div class="nl-pricetag"><b>28,00 €</b><span>la bûche glacée · 5 à 6 personnes</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="noel-sucres" class="nl-sec alt">
+      <div class="dc-garland" aria-hidden="true"></div>
+      <div class="nl-in">
+        <h2 class="nl-h2">Nos <b>plaisirs sucrés</b></h2>
+        <p class="nl-intro">Un plateau de petits fours frais et nos boîtes de macarons.</p>
+        <div class="nl-items">
+          <div class="nl-item"><div class="ph"><img src="noel-plateau-petits-fours.png" alt="Plateau de petits fours frais sucrés" style="object-position:center 72%" loading="lazy"></div><div class="tx"><h3>Plateau de petits fours frais sucrés</h3><p class="dsc">Un assortiment sucré pour vos réceptions.</p><div class="pr"><span>20 pièces</span><b>22,00 €</b></div></div></div>
+          <div class="nl-item"><div class="ph"><img src="grande-boite-de-macaron.png" alt="Grande boîte de macarons" loading="lazy"></div><div class="tx"><h3>Grande boîte de macarons</h3><p class="dsc">Un assortiment de nos macarons du moment.</p><div class="pr"><span>15 pièces</span><b>17,00 €</b></div></div></div>
+          <div class="nl-item"><div class="ph"><img src="petite-boite-de-macarons.png" alt="Petite boîte de macarons" loading="lazy"></div><div class="tx"><h3>Petite boîte de macarons</h3><p class="dsc">Un assortiment de nos macarons du moment.</p><div class="pr"><span>8 pièces</span><b>10,00 €</b></div></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="noel-sales" class="nl-sec has-trees nl-salty">
+      <div class="nl-in">
+        <h2 class="nl-h2">Nos <b>gourmandises salées</b></h2>
+        <p class="nl-intro">Pour l’apéritif, à partager autour de la table des fêtes.</p>
+        <div class="nl-items two">
+          <div class="nl-item"><div class="ph"><img src="noel-pains-surprise.jpg" alt="Brochettes de pains surprise" style="object-position:center 55%" loading="lazy"></div><div class="tx"><h3>Brochette de pains surprise</h3><div class="pr"><span>9 pièces</span><b>10,00 €</b></div></div></div>
+          <div class="nl-item"><div class="ph"><img src="noel-plateau-fours-sales.jpg" alt="Plateau de petits fours salés" style="object-position:center 55%" loading="lazy"></div><div class="tx"><h3>Plateau de petits fours chauds</h3>
+            <ul class="nl-chips"><li>Mini-quiches</li><li>Mini-pizzas</li><li>Mini croque-monsieur</li><li>Feuilletés saucisse</li><li>Feuilletés viande</li><li>Gougères</li></ul>
+            <div class="pr"><span>32 pièces</span><b>28,00 €</b></div></div></div>
+        </div>
+      </div>
+      <img class="dc-tree l" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy">
+    </section>
+
+    <section id="noel-pains" class="nl-sec alt">
+      <img class="dc-branch" src="noel-deco-branche.png" alt="" aria-hidden="true" loading="lazy">
+      <div class="nl-in">
+        <h2 class="nl-h2">Nos <b>pains de fêtes</b></h2>
+        <p class="nl-intro">Nos pains spéciaux : aux fruits, aux graines et aux épices, pour la table de Noël.</p>
+        <div class="nl-bread-ph">
+          <figure><div class="ph"><img src="noel-pain-seigle-citron.png" alt="Seigle citron" loading="lazy"></div><figcaption>Seigle citron</figcaption></figure>
+          <figure><div class="ph"><img src="noel-pain-fruits-rustique.png" alt="Pain aux fruits rustique" loading="lazy"></div><figcaption>Pain aux fruits rustique</figcaption></figure>
+          <figure><div class="ph"><img src="noel-pain-ecureuil.png" alt="L’Écureuil" loading="lazy"></div><figcaption>L’Écureuil</figcaption></figure>
+          <figure><div class="ph"><img src="noel-pain-bucheron.png" alt="Le Bûcheron" loading="lazy"></div><figcaption>Le Bûcheron</figcaption></figure>
+        </div>
+        <ul class="nl-table">
+          <li class="th"><span>Produit</span><span>Poids</span><span>Prix</span></li>
+          <li><span class="t-n">Pain de seigle</span><span class="t-w">350 g</span><span class="t-p">2,80 €</span></li>
+          <li><span class="t-n">Pain seigle citron</span><span class="t-w">350 g</span><span class="t-p">3,50 €</span></li>
+          <li><span class="t-n">Pain complet</span><span class="t-w">350 g</span><span class="t-p">2,80 €</span></li>
+          <li><span class="t-n">Pain châtaigne figue</span><span class="t-w">350 g</span><span class="t-p">5,30 €</span></li>
+          <li><span class="t-n">Pain 7 céréales, noix et noisettes</span><span class="t-w">350 g</span><span class="t-p">4,60 €</span></li>
+          <li><span class="t-n">L’Écureuil</span><span class="t-w">350 g</span><span class="t-p">3,50 €</span></li>
+          <li><span class="t-n">Pain d’épices</span><span class="t-w">350 g</span><span class="t-p">3,50 €</span></li>
+          <li><span class="t-n">Pain de campagne</span><span class="t-w">500 g</span><span class="t-p">2,80 €</span></li>
+          <li><span class="t-n">Le Bûcheron</span><span class="t-w">500 g</span><span class="t-p">4,50 €</span></li>
+          <li><span class="t-n">Pain de mie</span><span class="t-w">300 g</span><span class="t-p">2,50 €</span></li>
+          <li><span class="t-n">Brioche gourmande</span><span class="t-w">300 g</span><span class="t-p">4,50 €</span></li>
+          <li><span class="t-n">Pain individuel tradition</span><span class="t-w">À la pièce</span><span class="t-p">0,40 €</span></li>
+          <li><span class="t-n">Pain individuel aux graines</span><span class="t-w">À la pièce</span><span class="t-p">0,50 €</span></li>
+          <li><span class="t-n">Panettone</span><span class="t-w">400 g</span><span class="t-p">14,00 €</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="noel-horaires" class="nl-sec nl-hours">
+      <div class="nl-in">
+        <h2 class="nl-h2">Nos <b>horaires</b> des fêtes</h2>
+        <p class="nl-intro">Les autres jours, nos horaires habituels s’appliquent.</p>
+        <div class="nl-days">
+          <div class="nl-day">
+            <h3>Noël</h3>
+            <div class="row"><span>Jeudi 24 décembre 2026</span><b>7h00 – 17h00</b></div>
+            <div class="row"><span>Vendredi 25 décembre 2026</span><b class="closed">Fermé</b></div>
+          </div>
+          <div class="nl-day">
+            <h3>Nouvel An</h3>
+            <div class="row"><span>Jeudi 31 décembre 2026</span><b>7h00 – 17h00</b></div>
+            <div class="row"><span>Vendredi 1er janvier 2027</span><b class="closed">Fermé</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="nl-final">
+      <div class="dc-garland" aria-hidden="true"></div>
+      <div class="nl-in">
+        <h2>Appelez pour commander</h2>
+        <a href="tel:0130555394" class="big">01 30 55 53 94</a>
+        <p><b>Fin de prise de commande</b><br>Noël : <b>dimanche 20 décembre</b>, 13h00<br>Nouvel an : <b>dimanche 27 décembre</b>, 13h00<br>Commandes uniquement par téléphone.</p>
+        <p class="addr">Aux Plaisirs des Clayes · 119 rue Henri Prou, 78340 Les Clayes-sous-Bois</p>
+      </div>
+      <img class="dc-tree l" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree l2 sm flip" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r2 sm" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy">
+    </section>
+
+    </div>
+
     <div class="hero hero-split" data-noel-off>
       <div class="hero-media">
         <img src="accueil-tartelette.jpg" alt="Tartelette de la boutique, coupée en deux" loading="eager">
@@ -643,7 +823,7 @@
     </div>
 
     <!-- carousel nouveautés -->
-    <section class="news-section" aria-label="Nouveautés">
+    <section class="news-section" data-noel-off aria-label="Nouveautés">
       <div class="news-head">
         <div>
           <p class="eyebrow-left">Nouveautés</p>
@@ -2069,190 +2249,6 @@
     </div>
   </section>
 
-  <!-- ===== NOËL ===== -->
-  <section class="page" data-page="noel">
-   <div class="nl" data-noel>
-
-    <div class="nl-hero">
-      <div class="hn-sparks" aria-hidden="true"><img class="dc-spark" src="noel-deco-etoile.png" alt="" style="--x:6%;--y:10%;--s:20px;--d:0s" loading="lazy"><img class="dc-spark" src="noel-deco-etoile.png" alt="" style="--x:44%;--y:6%;--s:14px;--d:1.1s" loading="lazy"><img class="dc-spark" src="noel-deco-etoile.png" alt="" style="--x:90%;--y:9%;--s:22px;--d:0.5s" loading="lazy"><img class="dc-spark" src="noel-deco-etoile.png" alt="" style="--x:52%;--y:60%;--s:13px;--d:2s" loading="lazy"></div>
-      <div class="nl-in">
-        <div>
-          <h1>Joyeuses fêtes</h1>
-          <p class="nl-sub">Notre collection 2026</p>
-          <p class="nl-lead">Bûches, plateaux de fêtes, douceurs sucrées et salées, pains spéciaux : toute notre collection de Noël, faite maison aux Clayes-sous-Bois.</p>
-          <div class="nl-cta">
-            <a href="tel:0130555394" class="nl-btn">Commander : 01 30 55 53 94</a>
-            <a href="#noel-buches" data-nav-anchor="noel:noel-buches" class="nl-link">Voir la collection</a>
-          </div>
-        </div>
-        <figure class="nl-sign">
-          <div class="ph"><img src="noel-deco-buche.png" alt="La Bûche Signature Poire &amp; Caramel" loading="eager"></div>
-          <figcaption>
-            <span class="nm">La signature</span>
-            <span class="sv">Poire &amp; caramel, beurre salé</span>
-            <span class="pr">4 à 5 personnes · 35,00 €</span>
-          </figcaption>
-        </figure>
-      </div>
-      <img class="dc-tree l" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy">
-    </div>
-
-    <div class="nl-order">
-      <div class="dc-garland" aria-hidden="true"></div>
-      <div class="nl-in">
-        <p class="nl-kicker">Commandes de fêtes</p>
-        <h2>Pensez à commander pour vos fêtes !</h2>
-        <div class="nl-dl">
-          <div><span class="lb">Commandes de Noël</span><span class="dt">Dimanche 20 décembre</span><span class="hr">Dernier délai à 13h00</span></div>
-          <div><span class="lb">Commandes du Nouvel An</span><span class="dt">Dimanche 27 décembre</span><span class="hr">Dernier délai à 13h00</span></div>
-        </div>
-        <p class="tel-line">Commandes uniquement par téléphone<br><a href="tel:0130555394">01 30 55 53 94</a></p>
-      </div>
-    </div>
-
-    <section id="noel-buches" class="nl-sec">
-      <div class="nl-in">
-        <h2 class="nl-h2">Nos <b>bûches</b></h2>
-        <p class="nl-intro">À commander avant le 20 décembre 13h00. Chaque bûche est présentée entière et à la coupe, au même tarif pour les quatre parfums.</p>
-        <div class="nl-pairs">
-          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-praline.png" alt="Bûche Praliné" loading="lazy"></div><div class="ph"><img src="noel-decoupe-praline.png" alt="Coupe de la bûche praliné" loading="lazy"></div></div><h3>Bûche Praliné</h3></div>
-          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-chocolat.png" alt="Bûche Chocolat" loading="lazy"></div><div class="ph"><img src="noel-decoupe-chocolat.png" alt="Coupe de la bûche chocolat" loading="lazy"></div></div><h3>Bûche Chocolat</h3></div>
-          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-fruits-rouges.png" alt="Bûche Fruits Rouges" loading="lazy"></div><div class="ph"><img src="noel-decoupe-fruits-rouges.png" alt="Coupe de la bûche fruits rouges" loading="lazy"></div></div><h3>Bûche Fruits Rouges</h3></div>
-          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-exotique.png" alt="Bûche Exotique" loading="lazy"></div><div class="ph"><img src="noel-decoupe-exotique.png" alt="Coupe de la bûche exotique" loading="lazy"></div></div><h3>Bûche Exotique</h3></div>
-        </div>
-        <div class="nl-prices">
-          <div class="pl">
-            <h3>Tarifs des quatre parfums</h3>
-            <p class="sm">Individuelle, 4 à 5 ou 6 à 7 personnes.</p>
-          </div>
-          <div>
-            <div class="nl-prow"><span>Individuelle</span><b>6,00 €</b></div>
-            <div class="nl-prow"><span>4 à 5 personnes</span><b>28,00 €</b></div>
-            <div class="nl-prow"><span>6 à 7 personnes</span><b>38,00 €</b></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="nl-sec alt nl-indiv">
-      <div class="nl-in">
-        <div class="ph"><img src="noel-buchettes-mini.png" alt="Les bûchettes individuelles" loading="lazy"></div>
-        <div>
-          <h2 class="nl-h2">Les <b>bûchettes</b> individuelles</h2>
-          <p class="nl-intro">Praliné, chocolat, fruits rouges et exotique, en format individuel.</p>
-          <div class="nl-pricetag"><b>6,00 €</b><span>la bûchette individuelle</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="nl-sec nl-ice">
-      <img class="dc-cone" src="noel-deco-pomme-de-pin.png" alt="" aria-hidden="true" loading="lazy">
-      <div class="nl-in">
-        <div class="ph"><img src="noel-buches-glacees.png" alt="Nos trois bûches glacées" loading="lazy"></div>
-        <div>
-          <h2 class="nl-h2 nl-big">Nos <b>bûches glacées</b></h2>
-          <p class="nl-intro">Pour terminer le repas en fraîcheur. Une seule taille, pour 5 à 6 personnes.</p>
-          <ul class="nl-flavors">
-            <li>Poire &amp; Caramel</li>
-            <li>Framboise &amp; Cassis</li>
-            <li>Vanille &amp; Chocolat</li>
-          </ul>
-          <div class="nl-pricetag"><b>28,00 €</b><span>la bûche glacée · 5 à 6 personnes</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="nl-sec alt">
-      <div class="dc-garland" aria-hidden="true"></div>
-      <div class="nl-in">
-        <h2 class="nl-h2">Nos <b>plaisirs sucrés</b></h2>
-        <p class="nl-intro">Un plateau de petits fours frais et nos boîtes de macarons.</p>
-        <div class="nl-items">
-          <div class="nl-item"><div class="ph"><img src="noel-plateau-petits-fours.png" alt="Plateau de petits fours frais sucrés" style="object-position:center 72%" loading="lazy"></div><div class="tx"><h3>Plateau de petits fours frais sucrés</h3><p class="dsc">Un assortiment sucré pour vos réceptions.</p><div class="pr"><span>20 pièces</span><b>22,00 €</b></div></div></div>
-          <div class="nl-item"><div class="ph"><img src="grande-boite-de-macaron.png" alt="Grande boîte de macarons" loading="lazy"></div><div class="tx"><h3>Grande boîte de macarons</h3><p class="dsc">Un assortiment de nos macarons du moment.</p><div class="pr"><span>15 pièces</span><b>17,00 €</b></div></div></div>
-          <div class="nl-item"><div class="ph"><img src="petite-boite-de-macarons.png" alt="Petite boîte de macarons" loading="lazy"></div><div class="tx"><h3>Petite boîte de macarons</h3><p class="dsc">Un assortiment de nos macarons du moment.</p><div class="pr"><span>8 pièces</span><b>10,00 €</b></div></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="nl-sec has-trees nl-salty">
-      <div class="nl-in">
-        <h2 class="nl-h2">Nos <b>gourmandises salées</b></h2>
-        <p class="nl-intro">Pour l’apéritif, à partager autour de la table des fêtes.</p>
-        <div class="nl-items two">
-          <div class="nl-item"><div class="ph"><img src="noel-pains-surprise.jpg" alt="Brochettes de pains surprise" style="object-position:center 55%" loading="lazy"></div><div class="tx"><h3>Brochette de pains surprise</h3><div class="pr"><span>9 pièces</span><b>10,00 €</b></div></div></div>
-          <div class="nl-item"><div class="ph"><img src="noel-plateau-fours-sales.jpg" alt="Plateau de petits fours salés" style="object-position:center 55%" loading="lazy"></div><div class="tx"><h3>Plateau de petits fours chauds</h3>
-            <ul class="nl-chips"><li>Mini-quiches</li><li>Mini-pizzas</li><li>Mini croque-monsieur</li><li>Feuilletés saucisse</li><li>Feuilletés viande</li><li>Gougères</li></ul>
-            <div class="pr"><span>32 pièces</span><b>28,00 €</b></div></div></div>
-        </div>
-      </div>
-      <img class="dc-tree l" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy">
-    </section>
-
-    <section class="nl-sec alt">
-      <img class="dc-branch" src="noel-deco-branche.png" alt="" aria-hidden="true" loading="lazy">
-      <div class="nl-in">
-        <h2 class="nl-h2">Nos <b>pains de fêtes</b></h2>
-        <p class="nl-intro">Nos pains spéciaux : aux fruits, aux graines et aux épices, pour la table de Noël.</p>
-        <div class="nl-bread-ph">
-          <figure><div class="ph"><img src="noel-pain-seigle-citron.png" alt="Seigle citron" loading="lazy"></div><figcaption>Seigle citron</figcaption></figure>
-          <figure><div class="ph"><img src="noel-pain-fruits-rustique.png" alt="Pain aux fruits rustique" loading="lazy"></div><figcaption>Pain aux fruits rustique</figcaption></figure>
-          <figure><div class="ph"><img src="noel-pain-ecureuil.png" alt="L’Écureuil" loading="lazy"></div><figcaption>L’Écureuil</figcaption></figure>
-          <figure><div class="ph"><img src="noel-pain-bucheron.png" alt="Le Bûcheron" loading="lazy"></div><figcaption>Le Bûcheron</figcaption></figure>
-        </div>
-        <ul class="nl-table">
-          <li class="th"><span>Produit</span><span>Poids</span><span>Prix</span></li>
-          <li><span class="t-n">Pain de seigle</span><span class="t-w">350 g</span><span class="t-p">2,80 €</span></li>
-          <li><span class="t-n">Pain seigle citron</span><span class="t-w">350 g</span><span class="t-p">3,50 €</span></li>
-          <li><span class="t-n">Pain complet</span><span class="t-w">350 g</span><span class="t-p">2,80 €</span></li>
-          <li><span class="t-n">Pain châtaigne figue</span><span class="t-w">350 g</span><span class="t-p">5,30 €</span></li>
-          <li><span class="t-n">Pain 7 céréales, noix et noisettes</span><span class="t-w">350 g</span><span class="t-p">4,60 €</span></li>
-          <li><span class="t-n">L’Écureuil</span><span class="t-w">350 g</span><span class="t-p">3,50 €</span></li>
-          <li><span class="t-n">Pain d’épices</span><span class="t-w">350 g</span><span class="t-p">3,50 €</span></li>
-          <li><span class="t-n">Pain de campagne</span><span class="t-w">500 g</span><span class="t-p">2,80 €</span></li>
-          <li><span class="t-n">Le Bûcheron</span><span class="t-w">500 g</span><span class="t-p">4,50 €</span></li>
-          <li><span class="t-n">Pain de mie</span><span class="t-w">300 g</span><span class="t-p">2,50 €</span></li>
-          <li><span class="t-n">Brioche gourmande</span><span class="t-w">300 g</span><span class="t-p">4,50 €</span></li>
-          <li><span class="t-n">Pain individuel tradition</span><span class="t-w">À la pièce</span><span class="t-p">0,40 €</span></li>
-          <li><span class="t-n">Pain individuel aux graines</span><span class="t-w">À la pièce</span><span class="t-p">0,50 €</span></li>
-          <li><span class="t-n">Panettone</span><span class="t-w">400 g</span><span class="t-p">14,00 €</span></li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="nl-sec nl-hours">
-      <div class="nl-in">
-        <h2 class="nl-h2">Nos <b>horaires</b> des fêtes</h2>
-        <p class="nl-intro">Les autres jours, nos horaires habituels s’appliquent.</p>
-        <div class="nl-days">
-          <div class="nl-day">
-            <h3>Noël</h3>
-            <div class="row"><span>Jeudi 24 décembre 2026</span><b>7h00 – 17h00</b></div>
-            <div class="row"><span>Vendredi 25 décembre 2026</span><b class="closed">Fermé</b></div>
-          </div>
-          <div class="nl-day">
-            <h3>Nouvel An</h3>
-            <div class="row"><span>Jeudi 31 décembre 2026</span><b>7h00 – 17h00</b></div>
-            <div class="row"><span>Vendredi 1er janvier 2027</span><b class="closed">Fermé</b></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="nl-final">
-      <div class="dc-garland" aria-hidden="true"></div>
-      <div class="nl-in">
-        <h2>Appelez pour commander</h2>
-        <a href="tel:0130555394" class="big">01 30 55 53 94</a>
-        <p><b>Fin de prise de commande</b><br>Noël : <b>dimanche 20 décembre</b>, 13h00<br>Nouvel an : <b>dimanche 27 décembre</b>, 13h00<br>Commandes uniquement par téléphone.</p>
-        <p class="addr">Aux Plaisirs des Clayes · 119 rue Henri Prou, 78340 Les Clayes-sous-Bois</p>
-      </div>
-      <img class="dc-tree l" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree l2 sm flip" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r2 sm" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy">
-    </section>
-
-   </div>
-  </section>
-
 </main>
 
 <footer class="site-footer">
@@ -2263,7 +2259,7 @@
     </div>
     <div class="footer-nav">
       <a href="#home" data-nav="home">Accueil</a>
-      <a href="#noel" data-nav="noel" data-noel>Noël 2026</a>
+      <a href="#noel-buches" data-nav-anchor="home:noel-buches" data-noel>La collection de Noël</a>
       <a href="#maison" data-nav="maison">Notre Histoire : Aux Plaisirs des Clayes</a>
       <a href="#produits" data-nav="produits">Produits</a>
       <a href="#boutique" data-nav="boutique">Boutique</a>
@@ -2302,7 +2298,7 @@
   var pages = document.querySelectorAll('.page');
 
   function applySeo(page) {
-    var meta = PAGE_META[page];
+    var meta = (page === 'home' && !NOEL_OVER) ? PAGE_META.noel : PAGE_META[page];
     if (!meta) return;
     document.title = meta.title;
     var tag = document.querySelector('meta[name="description"]');
@@ -2318,7 +2314,7 @@
   if (NOEL_OVER) document.documentElement.classList.add('noel-over');
 
   function showPage(page) {
-    if (page === 'noel' && NOEL_OVER) page = 'home';
+    if (page === 'noel') page = 'home';
     pages.forEach(function (sec) {
       sec.classList.toggle('active', sec.getAttribute('data-page') === page);
     });
@@ -2330,6 +2326,7 @@
   }
 
   function navigate(page, anchor) {
+    if (page === 'noel') page = 'home';
     var isPageHash = PAGES.indexOf(page) !== -1;
     if (!isPageHash) return;
     showPage(page);
@@ -2347,8 +2344,9 @@
   function currentRouteFromHash() {
     var raw = (window.location.hash || '#home').slice(1);
     if (!raw) return { page: 'home' };
+    if (raw === 'noel') return { page: 'home' };
     if (PAGES.indexOf(raw) !== -1) return { page: raw };
-    if (raw.indexOf('noel-') === 0) return { page: 'noel', anchor: raw };
+    if (raw.indexOf('noel-') === 0) return { page: 'home', anchor: raw };
     // anchor-only hash (e.g. #pain) -> stay on produits
     return { page: 'produits', anchor: raw };
   }

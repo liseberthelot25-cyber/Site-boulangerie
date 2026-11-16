@@ -530,11 +530,11 @@
 
   /* pains */
   .nl-bread-ph, .nl-table { max-width: 860px; }
-  .nl-bread-ph { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 30px; }
+  .nl-bread-ph { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px 10px; margin-bottom: 34px; }
   .nl-bread-ph figure { margin: 0; }
   .nl-bread-ph .ph { aspect-ratio: 1 / 1; overflow: hidden; border-radius: 50%; background: var(--card); box-shadow: 0 8px 18px rgba(78,41,22,0.15); }
   .nl-bread-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .nl-bread-ph figcaption { font-family: 'Playfair Display', serif; font-weight: 500; font-size: 16px; text-align: center; margin-top: 8px; }
+  .nl-bread-ph figcaption { font-family: 'Playfair Display', serif; font-weight: 500; font-size: 14px; line-height: 1.25; text-align: center; margin-top: 8px; }
   .nl-table { list-style: none; padding: 0; margin: 0; background: rgba(255,255,255,0.38); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
   .nl-table li { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "n p" "w p"; column-gap: 14px; align-items: center; padding: 13px 20px; border-top: 1px solid var(--line); }
   .nl-table li:first-child { border-top: 0; }
@@ -543,7 +543,8 @@
   .nl-table .t-p { grid-area: p; font-family: 'Manrope', sans-serif; font-size: 16px; font-weight: 700; color: var(--n); text-align: right; }
   .nl-table .th { display: none; }
   @media (min-width: 700px) {
-    .nl-bread-ph { gap: 18px; }
+    .nl-bread-ph { grid-template-columns: repeat(4, 1fr); gap: 26px 18px; }
+    .nl-bread-ph figcaption { font-size: 16px; }
     .nl-table li { grid-template-columns: 1fr 140px 110px; grid-template-areas: "n w p"; padding: 13px 26px; }
     .nl-table .t-w { font-size: 14px; }
     .nl-table li.th { display: grid; background: rgba(78,41,22,0.07); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--m); font-weight: 700; padding-top: 11px; padding-bottom: 11px; }
@@ -2179,8 +2180,8 @@
         <h2 class="nl-h2">Nos <b>gourmandises salées</b></h2>
         <p class="nl-intro">Pour l’apéritif, à partager autour de la table des fêtes.</p>
         <div class="nl-items two">
-          <div class="nl-item"><div class="tx"><h3>Brochette de pains surprise</h3><div class="pr"><span>9 pièces</span><b>10,00 €</b></div></div></div>
-          <div class="nl-item"><div class="tx"><h3>Plateau de petits fours chauds</h3>
+          <div class="nl-item"><div class="ph"><img src="noel-pains-surprise.jpg" alt="Brochettes de pains surprise" style="object-position:center 55%" loading="lazy"></div><div class="tx"><h3>Brochette de pains surprise</h3><div class="pr"><span>9 pièces</span><b>10,00 €</b></div></div></div>
+          <div class="nl-item"><div class="ph"><img src="noel-plateau-fours-sales.jpg" alt="Plateau de petits fours salés" style="object-position:center 55%" loading="lazy"></div><div class="tx"><h3>Plateau de petits fours chauds</h3>
             <ul class="nl-chips"><li>Mini-quiches</li><li>Mini-pizzas</li><li>Mini croque-monsieur</li><li>Feuilletés saucisse</li><li>Feuilletés viande</li><li>Gougères</li></ul>
             <div class="pr"><span>32 pièces</span><b>28,00 €</b></div></div></div>
         </div>
@@ -2194,9 +2195,18 @@
         <h2 class="nl-h2">Nos <b>pains de fêtes</b></h2>
         <p class="nl-intro">Nos pains spéciaux : aux fruits, aux graines et aux épices, pour la table de Noël.</p>
         <div class="nl-bread-ph">
-          <figure><div class="ph"><img src="noel-pain-bucheron.png" alt="Le Bûcheron" loading="lazy"></div><figcaption>Le Bûcheron</figcaption></figure>
-          <figure><div class="ph"><img src="noel-pain-seigle-citron.png" alt="Pain seigle citron" loading="lazy"></div><figcaption>Seigle citron</figcaption></figure>
+          <figure><div class="ph"><img src="tourte-au-seigle.png" alt="Pain de seigle" loading="lazy"></div><figcaption>Pain de seigle</figcaption></figure>
+          <figure><div class="ph"><img src="noel-pain-seigle-citron.png" alt="Seigle citron" loading="lazy"></div><figcaption>Seigle citron</figcaption></figure>
+          <figure><div class="ph"><img src="complet.png" alt="Pain complet" loading="lazy"></div><figcaption>Pain complet</figcaption></figure>
+          <figure><div class="ph"><img src="noel-pain-fruits-rustique.png" alt="Châtaigne figue" loading="lazy"></div><figcaption>Châtaigne figue</figcaption></figure>
+          <figure><div class="ph"><img src="6-cereales-noix-noisettes.png" alt="7 céréales" loading="lazy"></div><figcaption>7 céréales</figcaption></figure>
           <figure><div class="ph"><img src="noel-pain-ecureuil.png" alt="L’Écureuil" loading="lazy"></div><figcaption>L’Écureuil</figcaption></figure>
+          <figure><div class="ph"><img src="campagne.png" alt="Pain de campagne" loading="lazy"></div><figcaption>Pain de campagne</figcaption></figure>
+          <figure><div class="ph"><img src="noel-pain-bucheron.png" alt="Le Bûcheron" loading="lazy"></div><figcaption>Le Bûcheron</figcaption></figure>
+          <figure><div class="ph"><img src="pain-de-mie.png" alt="Pain de mie" loading="lazy"></div><figcaption>Pain de mie</figcaption></figure>
+          <figure><div class="ph"><img src="brioche-gourmande.png" alt="Brioche gourmande" loading="lazy"></div><figcaption>Brioche gourmande</figcaption></figure>
+          <figure><div class="ph"><img src="tradition.png" alt="Tradition (individuel)" loading="lazy"></div><figcaption>Tradition (individuel)</figcaption></figure>
+          <figure><div class="ph"><img src="tradigraine.png" alt="Aux graines (individuel)" loading="lazy"></div><figcaption>Aux graines (individuel)</figcaption></figure>
         </div>
         <ul class="nl-table">
           <li class="th"><span>Produit</span><span>Poids</span><span>Prix</span></li>

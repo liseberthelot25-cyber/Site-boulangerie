@@ -8,7 +8,7 @@
 <link rel="icon" href="logo-mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,700;1,400;1,500&display=swap" rel="stylesheet">
 <style>
   :root{
     --cream:#FBF6EF; --brown:#3B2A1E; --brown-soft:#4A3B2C; --orange:#A47551;
@@ -378,197 +378,194 @@
     .maison-intro h1 { font-size: 40px; }
   }
 
-  /* ===== NOËL 2026 (montagne : bleu glacier + chalet) ===== */
+  /* ===== NOËL 2026 (d'après le flyer : beige rosé, brun chocolat, sapins enneigés, guirlandes dorées) ===== */
   .noel-over [data-noel] { display: none !important; }
-  .mm-nav a.mm-noel { color: #B9D9E8; }
+  .mm-nav a.mm-noel { color: #E8C27A; }
 
-  /* ===== MODE NOËL : tout le site aux couleurs de Noël (retiré automatiquement après les fêtes) ===== */
+  /* ===== MODE NOËL : tout le site aux couleurs du flyer (retiré automatiquement après les fêtes) ===== */
   html:not(.noel-over) {
-    --cream: #F5F8FA; --brown: #253D55; --brown-soft: #3F5870; --orange: #547A97;
-    --tan: #547A97; --tan-light: #B9D9E8; --tan-lighter: #DCECF4; --beige: #E4EDF3;
-    --border: #C9DAE5; --muted: #5E7389; --footer-muted: #B7CAD8; --footer-muted2: #7E97AB;
+    --cream: #E9D9CA; --brown: #4E2916; --brown-soft: #6F4B3A; --orange: #6B3A22;
+    --tan: #8A5A3C; --tan-light: #D9B48F; --tan-lighter: #E8D2BA; --beige: #E1CEBC;
+    --border: #D2B9A3; --muted: #8A6A58; --footer-muted: #D6BFA9; --footer-muted2: #A08470;
   }
-  html:not(.noel-over) h1, html:not(.noel-over) h2, html:not(.noel-over) h3 { font-family: 'Cormorant Garamond', 'Instrument Serif', serif; font-weight: 600; }
+  html:not(.noel-over) h1, html:not(.noel-over) h2, html:not(.noel-over) h3 { font-family: 'Playfair Display', 'Instrument Serif', serif; font-weight: 500; font-variant-numeric: lining-nums; }
   html:not(.noel-over) [data-noel-off] { display: none !important; }
   html.noel-over [data-noel] { display: none !important; }
-  .hero-noel { position: relative; overflow: hidden; padding: 92px 0 64px; background: linear-gradient(180deg, #C4DCE9 0%, #DCEAF2 55%, #F5F8FA 100%); }
-  .hn-snow { position: absolute; inset: 0; pointer-events: none; opacity: 0.85; background-image: radial-gradient(circle, #fff 0 2px, transparent 3px), radial-gradient(circle, #fff 0 1.5px, transparent 2.5px), radial-gradient(circle, #fff 0 3px, transparent 4px); background-size: 170px 190px, 110px 130px, 260px 240px; background-position: 0 0, 40px 60px, 90px 20px; animation: hnSnow 30s linear infinite; }
-  @keyframes hnSnow { to { background-position: 30px 190px, 10px 190px, 60px 240px; } }
-  @media (prefers-reduced-motion: reduce) { .hn-snow { animation: none; } }
-  .hn-in { position: relative; max-width: 1360px; margin: 0 auto; padding: 0 20px; display: grid; gap: 34px; }
-  .hn-copy { text-align: center; }
-  .hn-copy .nl-kicker { font-size: 10.5px; letter-spacing: 2.5px; text-transform: uppercase; color: #547A97; margin: 0 0 10px; font-weight: 600; }
-  .hn-copy h1 { font-size: clamp(60px, 16vw, 124px); line-height: 1.08; color: #253D55; margin: 0 0 8px; }
-  .hn-sub { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: clamp(26px, 5vw, 36px); color: #547A97; margin: 0 0 18px; }
-  .hn-lead { font-size: 15px; line-height: 1.7; color: #3F5870; margin: 0 auto 24px; max-width: 440px; }
-  .hn-cta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px 24px; margin-bottom: 22px; }
-  .hero-noel .nl-btn { display: inline-block; font-size: 14px; font-weight: 600; color: #F5F8FA; background: #253D55; text-decoration: none; padding: 14px 26px; border-radius: 24px; }
-  .hero-noel .nl-link { font-size: 13px; font-weight: 600; color: #253D55; text-decoration: none; border-bottom: 1px solid #547A97; padding-bottom: 3px; }
-  .hero-noel .open-status { color: #253D55; background: rgba(255,255,255,0.65); border: 1px solid #B9D9E8; }
-  .hero-noel .open-status.is-closed .dot { background: #7E97AB; }
-  .hn-mosaic { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-bottom: 28px; }
-  .hn-mosaic figure { margin: 0; aspect-ratio: 4 / 5; border-radius: 999px 999px 22px 22px; overflow: hidden; background: #B9D9E8; box-shadow: 0 14px 30px rgba(37,61,85,0.18); }
-  .hn-mosaic figure:nth-child(even) { transform: translateY(28px); }
-  .hn-mosaic figure:nth-child(n+5) { display: none; }
-  .hn-mosaic img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  /* --- éléments de décoration réutilisables --- */
+  .dc-tree, .dc-spark, .dc-branch, .dc-cone { position: absolute; height: auto; pointer-events: none; user-select: none; -webkit-user-drag: none; }
+  .dc-tree { bottom: 0; width: clamp(84px, 21vw, 230px); z-index: 0; }
+  .dc-tree.flip { transform: scaleX(-1); }
+  .dc-tree.l { left: -5vw; } .dc-tree.r { right: -5vw; }
+  .dc-tree.sm { width: clamp(62px, 14vw, 160px); }
+  .dc-tree.l2 { left: clamp(48px, 13vw, 190px); } .dc-tree.r2 { right: clamp(48px, 13vw, 190px); }
+  .dc-garland { position: absolute; left: 0; right: 0; top: 0; height: 62px; pointer-events: none; z-index: 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='70' viewBox='0 0 400 70'%3E%3Cdefs%3E%3CradialGradient id='g'%3E%3Cstop offset='0' stop-color='%23FFF8DC'/%3E%3Cstop offset='.4' stop-color='%23FFE9A6' stop-opacity='.85'/%3E%3Cstop offset='1' stop-color='%23FFD773' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Cpath d='M0 8Q200 76 400 8' fill='none' stroke='%23D9A94A' stroke-width='1.6'/%3E%3Cg%3E%3Ccircle cx='40' cy='20' r='15' fill='url(%23g)'/%3E%3Ccircle cx='120' cy='36.6' r='15' fill='url(%23g)'/%3E%3Ccircle cx='200' cy='42' r='15' fill='url(%23g)'/%3E%3Ccircle cx='280' cy='36.6' r='15' fill='url(%23g)'/%3E%3Ccircle cx='360' cy='20' r='15' fill='url(%23g)'/%3E%3C/g%3E%3Cg fill='%23FFF6CC' stroke='%23E6BE63' stroke-width='.8'%3E%3Ccircle cx='40' cy='20' r='5.2'/%3E%3Ccircle cx='120' cy='36.6' r='5.2'/%3E%3Ccircle cx='200' cy='42' r='5.2'/%3E%3Ccircle cx='280' cy='36.6' r='5.2'/%3E%3Ccircle cx='360' cy='20' r='5.2'/%3E%3C/g%3E%3C/svg%3E") repeat-x 0 0 / min(400px, 96vw) auto; }
+  .dc-garland.low { top: auto; bottom: 0; transform: scaleY(-1); }
+  .dc-spark { width: var(--s, 26px); left: var(--x); top: var(--y); animation: dcTwinkle 4s ease-in-out infinite; animation-delay: var(--d, 0s); }
+  @keyframes dcTwinkle { 0%, 100% { opacity: 0.4; transform: scale(0.82); } 50% { opacity: 1; transform: scale(1.08); } }
+  @media (prefers-reduced-motion: reduce) { .dc-spark { animation: none; opacity: 0.9; } }
+  .dc-branch { top: -6px; right: -26px; width: clamp(170px, 38vw, 360px); z-index: 0; transform: rotate(8deg); }
+  .dc-cone { top: -10px; right: -14px; width: clamp(96px, 24vw, 190px); z-index: 0; transform: rotate(4deg); }
+
+  /* --- accueil : couverture façon flyer --- */
+  .hero-noel { position: relative; overflow: hidden; background: var(--cream); padding: 86px 0 0; text-align: center; }
+  .hn-sparks { position: absolute; inset: 0; pointer-events: none; }
+  .hn-in { position: relative; z-index: 1; max-width: 900px; margin: 0 auto; padding: 0 20px; }
+  .hn-logo { display: block; width: clamp(128px, 36vw, 190px); height: auto; margin: 4px auto 26px; }
+  .hn-copy h1 { font-size: clamp(40px, 12.4vw, 104px); line-height: 1.18; font-weight: 500; letter-spacing: -0.5px; color: var(--brown); margin: 0 0 4px; white-space: nowrap; }
+  .hn-sub { font-family: 'Manrope', sans-serif; font-weight: 700; font-size: clamp(15px, 3.8vw, 20px); letter-spacing: 0.3px; color: var(--brown); margin: 0 0 20px; }
+  .hn-lead { font-size: 14.5px; line-height: 1.7; color: var(--brown-soft); margin: 0 auto 22px; max-width: 440px; }
+  .hn-cta { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px 24px; margin-bottom: 20px; }
+  .hero-noel .nl-btn { display: inline-block; font-size: 14px; font-weight: 600; color: #F6EDE3; background: var(--brown); text-decoration: none; padding: 14px 28px; border-radius: 26px; }
+  .hero-noel .nl-link { font-size: 13px; font-weight: 600; color: var(--brown); text-decoration: none; border-bottom: 1px solid var(--tan); padding-bottom: 3px; }
+  .hero-noel .open-status { color: var(--brown); background: rgba(255,255,255,0.5); border: 1px solid var(--border); }
+  .hero-noel .open-status.is-closed .dot { background: #A08470; }
+  .hn-scene { position: relative; z-index: 1; display: flex; justify-content: center; align-items: flex-end; margin-top: 30px; min-height: clamp(150px, 40vw, 330px); }
+  .hn-buche { width: clamp(230px, 64vw, 470px); height: auto; display: block; position: relative; z-index: 2; margin-bottom: 4px; }
+  .hero-noel .dc-tree { width: clamp(88px, 25vw, 300px); }
+  .hero-noel .dc-tree.sm { width: clamp(68px, 18vw, 210px); z-index: 3; }
+  .hero-noel .dc-tree.l2 { left: clamp(36px, 12vw, 200px); } .hero-noel .dc-tree.r2 { right: clamp(30px, 11vw, 190px); }
   @media (min-width: 860px) {
-    .hero-noel { padding: 130px 0 96px; }
-    .hn-in { grid-template-columns: 0.8fr 1.2fr; align-items: center; gap: clamp(32px, 4vw, 64px); padding: 0 40px; }
-    .hn-copy { text-align: left; }
-    .hn-lead { margin-left: 0; }
-    .hn-cta { justify-content: flex-start; }
-    .hn-mosaic { grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 48px; }
-    .hn-mosaic figure:nth-child(n+5) { display: block; }
-    .hn-mosaic figure:nth-child(even) { transform: none; }
-    .hn-mosaic figure:nth-child(3n+2) { transform: translateY(48px); }
+    .hero-noel { padding-top: 92px; }
+    .hn-logo { width: 150px; margin-bottom: 18px; }
+    .hn-scene { margin-top: 26px; }
   }
 
-  .nl { --g: #B9D9E8; --g-soft: #DCECF4; --m: #547A97; --n: #253D55; --s: #F5F8FA; --c: #E7D9C6; --w: #88674D; background: var(--s); color: var(--n); font-family: 'Manrope', sans-serif; }
-  .nl h1, .nl h2, .nl h3 { font-family: 'Cormorant Garamond', 'Instrument Serif', serif; font-weight: 600; color: var(--n); }
-  .nl-sec, .nl-order, .nl-final { position: relative; }
-  .nl-sec { background: var(--s); }
-  .nl-sec::before, .nl-order::before, .nl-final::before {
-    content: ""; position: absolute; left: 0; right: 0; top: -39px; height: 40px; background: inherit; pointer-events: none;
-    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 40' preserveAspectRatio='none'%3E%3Cpath d='M0 40V24C150 2 300 2 450 20c150 18 300 18 450-4 150-22 250-12 300 4V40z'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat;
-    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 40' preserveAspectRatio='none'%3E%3Cpath d='M0 40V24C150 2 300 2 450 20c150 18 300 18 450-4 150-22 250-12 300 4V40z'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat;
-  }
-  .nl-in { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
-  .nl-sec { padding: 64px 0; }
+  /* --- page Noël --- */
+  .nl { --s: #E9D9CA; --s2: #F1E6DB; --n: #4E2916; --m: #7A503A; --gold: #D9A94A; --card: #F4EBE1; --line: rgba(78,41,22,0.16); background: var(--s); color: var(--n); font-family: 'Manrope', sans-serif; font-variant-numeric: lining-nums; }
+  .nl h1, .nl h2, .nl h3 { font-family: 'Playfair Display', 'Instrument Serif', serif; font-weight: 500; color: var(--n); }
+  .nl-sec, .nl-order, .nl-final { position: relative; overflow: hidden; }
+  .nl-sec { background: var(--s); padding: 88px 0 64px; }
+  .nl-sec.alt { background: var(--s2); }
+  .nl-in { position: relative; z-index: 1; max-width: 1100px; margin: 0 auto; padding: 0 20px; }
   .nl-kicker { font-size: 10.5px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--m); margin: 0 0 10px; font-weight: 600; }
-  .nl-h2 { font-size: clamp(36px, 7vw, 52px); line-height: 1.02; margin: 0 0 10px; }
-  .nl-h2.nl-big { font-size: clamp(34px, 9.5vw, 62px); line-height: 1; margin-bottom: 8px; white-space: nowrap; }
-  .nl-subline { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: clamp(24px, 5vw, 30px); color: var(--m); margin: 0 0 14px; }
-  .nl-intro { font-size: 14.5px; line-height: 1.7; color: #3F5870; margin: 0 0 30px; max-width: 560px; }
-  .nl-btn { display: inline-block; font-size: 14px; font-weight: 600; color: var(--s); background: var(--n); text-decoration: none; padding: 14px 26px; border-radius: 24px; }
-  .nl-btn.light { background: var(--s); color: var(--n); }
+  .nl-h2 { font-size: clamp(32px, 8.4vw, 54px); line-height: 1.1; font-weight: 400; margin: 0 0 10px; }
+  .nl-h2 b { font-weight: 700; }
+  .nl-h2.nl-big { font-size: clamp(26px, 7.6vw, 50px); line-height: 1.1; margin-bottom: 8px; white-space: nowrap; }
+  .nl-intro { font-size: 14px; line-height: 1.7; color: var(--m); margin: 0 0 28px; max-width: 560px; }
+  .nl-btn { display: inline-block; font-size: 14px; font-weight: 600; color: #F6EDE3; background: var(--n); text-decoration: none; padding: 14px 28px; border-radius: 26px; }
   .nl-link { font-size: 13px; font-weight: 600; color: var(--n); text-decoration: none; border-bottom: 1px solid var(--m); padding-bottom: 3px; }
 
-  /* hero */
-  .nl-hero { padding: 96px 0 52px; background: linear-gradient(180deg, #C9DFEB 0%, var(--s) 100%); }
-  .nl-hero .nl-in { display: grid; gap: 34px; }
-  .nl-hero h1 { font-size: clamp(60px, 15vw, 112px); line-height: 1.08; margin: 0 0 10px; }
-  .nl-sub { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 500; font-size: clamp(26px, 5vw, 36px); color: var(--m); margin: 0 0 20px; }
-  .nl-lead { font-size: 15px; line-height: 1.7; color: #3F5870; margin: 0 0 26px; max-width: 430px; }
+  /* hero de la page */
+  .nl-hero { position: relative; overflow: hidden; padding: 96px 0 124px; background: var(--s); }
+  .nl-hero .nl-in { display: grid; gap: 40px; }
+  .nl-hero h1 { font-size: clamp(42px, 12vw, 92px); line-height: 1.16; font-weight: 500; letter-spacing: -0.5px; margin: 0 0 6px; white-space: nowrap; }
+  .nl-sub { font-family: 'Manrope', sans-serif; font-weight: 700; font-size: clamp(15px, 3.8vw, 19px); color: var(--n); margin: 0 0 20px; }
+  .nl-lead { font-size: 14.5px; line-height: 1.7; color: var(--m); margin: 0 0 26px; max-width: 430px; }
   .nl-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 24px; }
-  .nl-sign { margin: 0; max-width: 460px; justify-self: center; width: 100%; }
-  .nl-sign .ph { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 999px 999px 28px 28px; background: var(--g); }
-  .nl-sign img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .nl-sign figcaption { padding: 18px 4px 0; text-align: center; }
-  .nl-sign .nm { display: block; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 32px; line-height: 1.05; color: var(--n); }
-  .nl-sign .sv { display: block; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 24px; color: var(--w); margin: 4px 0 10px; }
-  .nl-sign .pr { display: inline-block; font-size: 13px; font-weight: 600; color: var(--s); background: var(--n); border-radius: 20px; padding: 7px 16px; }
+  .nl-sign { margin: 0; max-width: 500px; justify-self: center; width: 100%; }
+  .nl-sign .ph { position: relative; aspect-ratio: 1 / 0.78; border-radius: 999px 999px 0 0; background: var(--card); }
+  .nl-sign img { position: absolute; left: 50%; bottom: -1%; width: 104%; max-width: none; height: auto; transform: translateX(-50%); }
+  .nl-sign figcaption { padding: 20px 4px 0; text-align: center; }
+  .nl-sign .nm { display: block; font-family: 'Playfair Display', serif; font-weight: 700; font-size: 28px; line-height: 1.1; color: var(--n); }
+  .nl-sign .sv { display: block; font-family: 'Playfair Display', serif; font-style: italic; font-size: 20px; color: var(--m); margin: 4px 0 12px; }
+  .nl-sign .pr { display: inline-block; font-size: 13px; font-weight: 700; color: #F6EDE3; background: var(--n); border-radius: 20px; padding: 8px 18px; }
+  .nl-hero .dc-tree { width: clamp(70px, 17vw, 190px); }
   @media (min-width: 860px) {
-    .nl-hero { padding: 140px 0 80px; }
-    .nl-hero .nl-in { grid-template-columns: 1fr 0.8fr; align-items: center; gap: 56px; }
+    .nl-hero { padding: 140px 0 84px; }
+    .nl-hero .nl-in { grid-template-columns: 1fr 0.85fr; align-items: center; gap: 56px; }
     .nl-sign { justify-self: end; }
   }
 
   /* commandes */
-  .nl-order { background: var(--n); color: var(--s); padding: 48px 0; }
-  .nl-order .nl-kicker { color: var(--g); }
-  .nl-order h2 { color: var(--s); font-size: clamp(30px, 6vw, 42px); line-height: 1.05; margin: 0 0 24px; }
+  .nl-order { background: var(--s2); padding: 92px 0 56px; }
+  .nl-order h2 { font-size: clamp(28px, 6.4vw, 42px); line-height: 1.12; font-weight: 400; margin: 0 0 24px; }
   .nl-dl { display: grid; gap: 14px; margin-bottom: 26px; }
-  .nl-dl > div { border: 1px solid rgba(185,217,232,0.45); border-radius: 22px; padding: 18px 20px; }
-  .nl-dl .lb { display: block; font-size: 10.5px; letter-spacing: 2px; text-transform: uppercase; color: var(--g); margin-bottom: 6px; font-weight: 600; }
-  .nl-dl .dt { display: block; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 30px; line-height: 1.1; color: var(--s); }
-  .nl-dl .hr { display: block; font-size: 14px; color: #D5E4EE; margin-top: 4px; }
-  .nl-order .tel-line { font-size: 14px; color: #D5E4EE; margin: 0; }
-  .nl-order .tel-line a { display: inline-block; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 36px; color: var(--s); text-decoration: none; border-bottom: 1px solid var(--g); margin-top: 6px; }
+  .nl-dl > div { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 18px 22px; }
+  .nl-dl .lb { display: block; font-size: 10.5px; letter-spacing: 2px; text-transform: uppercase; color: var(--m); margin-bottom: 6px; font-weight: 700; }
+  .nl-dl .dt { display: block; font-family: 'Playfair Display', serif; font-weight: 700; font-size: 24px; line-height: 1.15; color: var(--n); }
+  .nl-dl .hr { display: block; font-size: 14px; color: var(--m); margin-top: 4px; }
+  .nl-order .tel-line { font-size: 14px; color: var(--m); margin: 0; }
+  .nl-order .tel-line a { display: inline-block; font-family: 'Playfair Display', serif; font-weight: 700; font-size: 34px; color: var(--n); text-decoration: none; border-bottom: 2px solid var(--gold); margin-top: 6px; }
   @media (min-width: 700px) { .nl-dl { grid-template-columns: 1fr 1fr; } }
 
   /* bûches */
-  .nl-grid4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px 14px; }
-  .nl-card .ph { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 999px 999px 22px 22px; background: var(--g-soft); }
+  .nl-card .ph { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 16px; background: var(--card); box-shadow: 0 10px 22px rgba(78,41,22,0.14); }
   .nl-card img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .nl-card h3 { font-size: 24px; line-height: 1.1; margin: 12px 0 0; text-align: center; }
-  .nl-pairs { display: grid; grid-template-columns: 1fr; gap: 34px 24px; }
+  .nl-card h3 { font-size: 22px; line-height: 1.15; font-weight: 700; margin: 14px 0 0; text-align: center; }
+  .nl-pairs { display: grid; grid-template-columns: 1fr; gap: 38px 24px; }
   .nl-pairs .pp { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  .nl-pairs .nl-card h3 { font-size: 28px; }
-  @media (min-width: 860px) { .nl-pairs { grid-template-columns: 1fr 1fr; gap: 44px 32px; } .nl-pairs .pp { gap: 14px; } }
-  .nl-prices { background: var(--c); border-radius: 26px; padding: 26px 24px; margin-top: 30px; }
-  .nl-prices h3 { font-size: 28px; margin: 0 0 4px; }
-  .nl-prices p.sm { font-size: 13px; color: #6B5642; margin: 0 0 14px; }
-  .nl-prow { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 12px 0; border-top: 1px solid rgba(136,103,77,0.3); }
+  .nl-pairs .nl-card h3 { font-size: 26px; }
+  @media (min-width: 860px) { .nl-pairs { grid-template-columns: 1fr 1fr; gap: 48px 36px; } .nl-pairs .pp { gap: 14px; } }
+  .nl-prices { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 26px 24px; margin-top: 34px; }
+  .nl-prices h3 { font-size: 24px; font-weight: 700; margin: 0 0 4px; }
+  .nl-prices p.sm { font-size: 13px; color: var(--m); margin: 0 0 14px; }
+  .nl-prow { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 12px 0; border-top: 1px solid var(--line); }
   .nl-prow span { font-size: 15px; font-weight: 500; }
-  .nl-prow b { font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 600; color: var(--n); }
+  .nl-prow b { font-family: 'Manrope', sans-serif; font-size: 20px; font-weight: 700; color: var(--n); }
   @media (min-width: 860px) {
-    .nl-grid4 { grid-template-columns: repeat(4, 1fr); gap: 20px; }
     .nl-prices { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 40px; align-items: center; padding: 34px 40px; }
     .nl-prices .pl { margin: 0; }
   }
 
-  .nl-warm { background: var(--c); }
-  .nl-indiv .nl-in { display: grid; gap: 28px; }
-  .nl-indiv .ph { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 999px 999px 28px 28px; background: var(--g-soft); max-width: 420px; width: 100%; justify-self: center; }
-  .nl-indiv img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  @media (min-width: 860px) { .nl-indiv .nl-in { grid-template-columns: 0.7fr 1fr; align-items: center; gap: 64px; } }
-  /* glacées */
-  .nl-ice { background: var(--g-soft); }
-  .nl-ice .nl-in { display: grid; gap: 30px; }
-  .nl-ice .ph { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 999px 999px 28px 28px; background: var(--g); max-width: 460px; width: 100%; justify-self: center; }
-  .nl-ice img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  /* bûchettes individuelles + glacées */
+  .nl-indiv .nl-in, .nl-ice .nl-in { display: grid; gap: 30px; }
+  .nl-indiv .ph, .nl-ice .ph { aspect-ratio: 4 / 5; overflow: hidden; border-radius: 16px; background: var(--card); max-width: 440px; width: 100%; justify-self: center; box-shadow: 0 12px 26px rgba(78,41,22,0.15); }
+  .nl-indiv .ph img, .nl-ice .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .nl-flavors { list-style: none; padding: 0; margin: 0 0 22px; }
-  .nl-flavors li { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 28px; padding: 10px 0; border-top: 1px solid rgba(37,61,85,0.2); }
-  .nl-flavors li:last-child { border-bottom: 1px solid rgba(37,61,85,0.2); }
+  .nl-flavors li { font-family: 'Playfair Display', serif; font-weight: 500; font-size: 24px; padding: 11px 0; border-top: 1px solid var(--line); }
+  .nl-flavors li:last-child { border-bottom: 1px solid var(--line); }
   .nl-pricetag { display: inline-flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
-  .nl-pricetag b { font-family: 'Cormorant Garamond', serif; font-size: 44px; font-weight: 600; line-height: 1; }
-  .nl-pricetag span { font-size: 14px; color: #3F5870; }
-  @media (min-width: 860px) { .nl-ice .nl-in { grid-template-columns: 0.8fr 1fr; align-items: center; gap: 64px; } }
+  .nl-pricetag b { font-family: 'Manrope', sans-serif; font-size: 30px; font-weight: 700; line-height: 1; }
+  .nl-pricetag span { font-size: 14px; color: var(--m); }
+  @media (min-width: 860px) {
+    .nl-indiv .nl-in { grid-template-columns: 0.7fr 1fr; align-items: center; gap: 64px; }
+    .nl-ice .nl-in { grid-template-columns: 0.8fr 1fr; align-items: center; gap: 64px; }
+  }
 
   /* délices (sucrés + salés) */
   .nl-items { display: grid; gap: 16px; }
-  .nl-item { background: #fff; border-radius: 24px; overflow: hidden; border: 1px solid rgba(37,61,85,0.1); }
-  .nl-item .ph { aspect-ratio: 4 / 3; overflow: hidden; background: var(--g-soft); }
+  .nl-item { background: var(--card); border-radius: 18px; overflow: hidden; border: 1px solid var(--line); }
+  .nl-item .ph { aspect-ratio: 4 / 3; overflow: hidden; background: var(--s); }
   .nl-item .ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
   .nl-item .tx { padding: 20px 22px 22px; }
-  .nl-item h3 { font-size: 26px; line-height: 1.1; margin: 0 0 4px; }
-  .nl-item .dsc { font-size: 13.5px; line-height: 1.6; color: #3F5870; margin: 0 0 12px; }
-  .nl-item .pr { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; border-top: 1px solid rgba(37,61,85,0.14); padding-top: 12px; font-size: 14px; }
-  .nl-item .pr b { font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 600; color: var(--n); }
-  .nl-salty { background: var(--c); }
-  .nl-salty .nl-item { background: var(--s); border-color: rgba(136,103,77,0.25); }
+  .nl-item h3 { font-size: 21px; line-height: 1.2; font-weight: 700; margin: 0 0 4px; }
+  .nl-item .dsc { font-size: 13.5px; line-height: 1.6; color: var(--m); margin: 0 0 12px; }
+  .nl-item .pr { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; border-top: 1px solid var(--line); padding-top: 12px; font-size: 14px; font-style: italic; }
+  .nl-item .pr b { font-family: 'Manrope', sans-serif; font-style: normal; font-size: 20px; font-weight: 700; color: var(--n); }
   .nl-chips { list-style: none; padding: 0; margin: 0 0 14px; display: flex; flex-wrap: wrap; gap: 8px; }
-  .nl-chips li { font-size: 12.5px; color: #5E4A37; background: var(--c); border-radius: 14px; padding: 6px 12px; }
+  .nl-chips li { font-size: 12.5px; color: var(--m); background: var(--s); border-radius: 14px; padding: 6px 12px; }
+  .has-trees { padding-bottom: 118px; }
   @media (min-width: 700px) { .nl-items { grid-template-columns: repeat(3, 1fr); gap: 20px; } .nl-items.two { grid-template-columns: repeat(2, 1fr); } }
 
   /* pains */
   .nl-bread-ph, .nl-table { max-width: 860px; }
   .nl-bread-ph { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 30px; }
   .nl-bread-ph figure { margin: 0; }
-  .nl-bread-ph .ph { aspect-ratio: 1 / 1; overflow: hidden; border-radius: 50%; background: var(--c); }
+  .nl-bread-ph .ph { aspect-ratio: 1 / 1; overflow: hidden; border-radius: 50%; background: var(--card); box-shadow: 0 8px 18px rgba(78,41,22,0.15); }
   .nl-bread-ph img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .nl-bread-ph figcaption { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 19px; text-align: center; margin-top: 8px; }
-  .nl-table { list-style: none; padding: 0; margin: 0; background: #fff; border: 1px solid rgba(37,61,85,0.12); border-radius: 22px; overflow: hidden; }
-  .nl-table li { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "n p" "w p"; column-gap: 14px; align-items: center; padding: 14px 20px; border-top: 1px solid rgba(37,61,85,0.1); }
+  .nl-bread-ph figcaption { font-family: 'Playfair Display', serif; font-weight: 500; font-size: 16px; text-align: center; margin-top: 8px; }
+  .nl-table { list-style: none; padding: 0; margin: 0; background: rgba(255,255,255,0.38); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; }
+  .nl-table li { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "n p" "w p"; column-gap: 14px; align-items: center; padding: 13px 20px; border-top: 1px solid var(--line); }
   .nl-table li:first-child { border-top: 0; }
-  .nl-table .t-n { grid-area: n; font-size: 16px; font-weight: 600; }
-  .nl-table .t-w { grid-area: w; font-size: 13px; color: #5E7389; }
-  .nl-table .t-p { grid-area: p; font-family: 'Cormorant Garamond', serif; font-size: 28px; font-weight: 600; color: var(--n); text-align: right; }
+  .nl-table .t-n { grid-area: n; font-size: 15.5px; font-weight: 500; }
+  .nl-table .t-w { grid-area: w; font-size: 13px; color: var(--m); }
+  .nl-table .t-p { grid-area: p; font-family: 'Manrope', sans-serif; font-size: 16px; font-weight: 700; color: var(--n); text-align: right; }
   .nl-table .th { display: none; }
   @media (min-width: 700px) {
     .nl-bread-ph { gap: 18px; }
-    .nl-table li { grid-template-columns: 1fr 140px 110px; grid-template-areas: "n w p"; padding: 14px 26px; }
+    .nl-table li { grid-template-columns: 1fr 140px 110px; grid-template-areas: "n w p"; padding: 13px 26px; }
     .nl-table .t-w { font-size: 14px; }
-    .nl-table li.th { display: grid; background: var(--g-soft); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--m); font-weight: 600; padding-top: 11px; padding-bottom: 11px; }
+    .nl-table li.th { display: grid; background: rgba(78,41,22,0.07); font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--m); font-weight: 700; padding-top: 11px; padding-bottom: 11px; }
     .nl-table li.th span:last-child { text-align: right; }
   }
 
   /* horaires */
-  .nl-hours { background: var(--g-soft); }
   .nl-days { display: grid; gap: 14px; }
-  .nl-day { background: var(--s); border-radius: 24px; padding: 22px; }
-  .nl-day h3 { font-size: 30px; margin: 0 0 8px; }
-  .nl-day .row { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 11px 0; border-top: 1px solid rgba(37,61,85,0.14); font-size: 14.5px; }
-  .nl-day .row b { font-weight: 600; text-align: right; }
-  .nl-day .row .closed { color: var(--w); }
+  .nl-day { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 22px; }
+  .nl-day h3 { font-size: 24px; font-weight: 700; margin: 0 0 8px; }
+  .nl-day .row { display: flex; justify-content: space-between; align-items: baseline; gap: 14px; padding: 11px 0; border-top: 1px solid var(--line); font-size: 14.5px; }
+  .nl-day .row b { font-weight: 700; text-align: right; }
+  .nl-day .row .closed { color: #A8693F; }
   @media (min-width: 700px) { .nl-days { grid-template-columns: 1fr 1fr; gap: 20px; } }
 
-  /* contact final */
-  .nl-final { background: var(--n); color: var(--s); text-align: center; padding: 64px 0; }
-  .nl-final h2 { color: var(--s); font-size: clamp(34px, 7vw, 52px); line-height: 1.05; margin: 0 0 12px; }
-  .nl-final p { font-size: 14.5px; line-height: 1.7; color: #D5E4EE; margin: 0 0 22px; }
-  .nl-final .big { display: inline-block; font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: clamp(38px, 9vw, 60px); color: var(--s); text-decoration: none; border-bottom: 1px solid var(--g); margin-bottom: 26px; }
-  .nl-final .addr { font-size: 13.5px; color: #B7CAD8; margin: 0; }
+  /* appel final */
+  .nl-final { background: var(--s2); text-align: center; padding: 96px 0 150px; }
+  .nl-final h2 { font-size: clamp(30px, 7.6vw, 50px); line-height: 1.12; font-weight: 400; margin: 0 0 8px; }
+  .nl-final .big { display: inline-block; font-family: 'Playfair Display', serif; font-weight: 700; font-size: clamp(34px, 10vw, 56px); color: var(--n); text-decoration: none; margin-bottom: 26px; }
+  .nl-final p { font-size: 14px; line-height: 1.8; color: var(--m); margin: 0 0 14px; }
+  .nl-final p b { color: var(--n); font-weight: 700; }
+  .nl-final .addr { font-size: 13px; color: var(--m); margin: 22px 0 0; }
 </style>
 </head>
 <body>
@@ -613,11 +610,11 @@
   <section class="page active" data-page="home">
     <!-- accueil Noël (remplacé automatiquement par l'accueil habituel après les fêtes) -->
     <div class="hero-noel" data-noel>
-      <div class="hn-snow" aria-hidden="true"></div>
+      <div class="hn-sparks" aria-hidden="true"><img class="dc-spark" src="noel-deco-etoile.png" alt="" style="--x:9%;--y:13%;--s:22px;--d:0s" loading="lazy"><img class="dc-spark" src="noel-deco-etoile.png" alt="" style="--x:34%;--y:11%;--s:15px;--d:1.2s" loading="lazy"><img class="dc-spark" src="noel-deco-etoile.png" alt="" style="--x:70%;--y:11%;--s:18px;--d:0.6s" loading="lazy"><img class="dc-spark" src="noel-deco-etoile.png" alt="" style="--x:84%;--y:14%;--s:24px;--d:2s" loading="lazy"><img class="dc-spark" src="noel-deco-etoile.png" alt="" style="--x:93%;--y:27%;--s:17px;--d:0.9s" loading="lazy"><img class="dc-spark" src="noel-deco-etoile.png" alt="" style="--x:5%;--y:29%;--s:19px;--d:1.6s" loading="lazy"><img class="dc-spark" src="noel-deco-etoile.png" alt="" style="--x:17%;--y:16%;--s:13px;--d:2.4s" loading="lazy"><img class="dc-spark" src="noel-deco-etoile.png" alt="" style="--x:80%;--y:17%;--s:14px;--d:0.3s" loading="lazy"></div>
       <div class="hn-in">
         <div class="hn-copy">
-          <p class="nl-kicker">Noël au cœur des montagnes</p>
-          <h1>Joyeuses Fêtes</h1>
+          <img class="hn-logo" src="noel-deco-logo.png" alt="Aux Plaisirs des Clayes · Boulanger, pâtissier, chocolatier" loading="eager">
+          <h1>Joyeuses fêtes</h1>
           <p class="hn-sub">Notre collection 2026</p>
           <p class="hn-lead">Bûches, plateaux de fêtes, douceurs et pains spéciaux, faits maison. Commandes par téléphone jusqu’au dimanche 20 décembre, 13h.</p>
           <div class="hn-cta">
@@ -626,15 +623,9 @@
           </div>
           <div class="open-status"><span class="dot"></span><span class="status-text">—</span></div>
         </div>
-        <div class="hn-mosaic">
-          <figure><img src="noel-signature.png" alt="La Bûche Signature Poire &amp; Caramel" loading="eager"></figure>
-          <figure><img src="noel-decoupe-exotique.png" alt="Coupe de la bûche Exotique" loading="eager"></figure>
-          <figure><img src="noel-decoupe-fruits-rouges.png" alt="Coupe de la bûche Fruits Rouges" loading="lazy"></figure>
-          <figure><img src="noel-decoupe-chocolat.png" alt="Coupe de la bûche Chocolat" loading="lazy"></figure>
-          <figure><img src="noel-buchettes-gourmandes.png" alt="Quatre bûchettes de Noël" loading="lazy"></figure>
-          <figure><img src="noel-decoupe-praline.png" alt="Coupe de la bûche Praliné" loading="lazy"></figure>
-        </div>
       </div>
+      <div class="hn-scene"><img class="hn-buche" src="noel-deco-buche.png" alt="La Bûche Signature Poire &amp; Caramel" loading="eager"></div>
+      <img class="dc-tree l" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree l2 sm flip" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r2 sm" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy">
     </div>
     <div class="hero hero-split" data-noel-off>
       <div class="hero-media">
@@ -2082,10 +2073,10 @@
    <div class="nl" data-noel>
 
     <div class="nl-hero">
+      <div class="hn-sparks" aria-hidden="true"><img class="dc-spark" src="noel-deco-etoile.png" alt="" style="--x:6%;--y:10%;--s:20px;--d:0s" loading="lazy"><img class="dc-spark" src="noel-deco-etoile.png" alt="" style="--x:44%;--y:6%;--s:14px;--d:1.1s" loading="lazy"><img class="dc-spark" src="noel-deco-etoile.png" alt="" style="--x:90%;--y:9%;--s:22px;--d:0.5s" loading="lazy"><img class="dc-spark" src="noel-deco-etoile.png" alt="" style="--x:52%;--y:60%;--s:13px;--d:2s" loading="lazy"></div>
       <div class="nl-in">
         <div>
-          <p class="nl-kicker">Noël au cœur des montagnes</p>
-          <h1>Joyeuses Fêtes</h1>
+          <h1>Joyeuses fêtes</h1>
           <p class="nl-sub">Notre collection 2026</p>
           <p class="nl-lead">Bûches, plateaux de fêtes, douceurs sucrées et salées, pains spéciaux : toute notre collection de Noël, faite maison aux Clayes-sous-Bois.</p>
           <div class="nl-cta">
@@ -2094,17 +2085,19 @@
           </div>
         </div>
         <figure class="nl-sign">
-          <div class="ph"><img src="noel-signature.png" alt="La Bûche Signature Poire &amp; Caramel" loading="eager"></div>
+          <div class="ph"><img src="noel-deco-buche.png" alt="La Bûche Signature Poire &amp; Caramel" loading="eager"></div>
           <figcaption>
-            <span class="nm">La Bûche Signature</span>
-            <span class="sv">Poire &amp; Caramel</span>
+            <span class="nm">La signature</span>
+            <span class="sv">Poire &amp; caramel, beurre salé</span>
             <span class="pr">4 à 5 personnes · 35,00 €</span>
           </figcaption>
         </figure>
       </div>
+      <img class="dc-tree l" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy">
     </div>
 
     <div class="nl-order">
+      <div class="dc-garland" aria-hidden="true"></div>
       <div class="nl-in">
         <p class="nl-kicker">Commandes de fêtes</p>
         <h2>Pensez à commander pour vos fêtes !</h2>
@@ -2118,9 +2111,8 @@
 
     <section id="noel-buches" class="nl-sec">
       <div class="nl-in">
-        <p class="nl-kicker">Nos bûches pâtissières</p>
-        <h2 class="nl-h2">Quatre parfums</h2>
-        <p class="nl-intro">Chaque bûche entière et à la coupe. Le même tarif pour les quatre parfums.</p>
+        <h2 class="nl-h2">Nos <b>bûches</b></h2>
+        <p class="nl-intro">À commander avant le 20 décembre 13h00. Chaque bûche est présentée entière et à la coupe, au même tarif pour les quatre parfums.</p>
         <div class="nl-pairs">
           <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-praline.png" alt="Bûche Praliné" loading="lazy"></div><div class="ph"><img src="noel-decoupe-praline.png" alt="Coupe de la bûche praliné" loading="lazy"></div></div><h3>Bûche Praliné</h3></div>
           <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-chocolat.png" alt="Bûche Chocolat" loading="lazy"></div><div class="ph"><img src="noel-decoupe-chocolat.png" alt="Coupe de la bûche chocolat" loading="lazy"></div></div><h3>Bûche Chocolat</h3></div>
@@ -2141,12 +2133,11 @@
       </div>
     </section>
 
-    <section class="nl-sec nl-indiv">
+    <section class="nl-sec alt nl-indiv">
       <div class="nl-in">
         <div class="ph"><img src="noel-buchettes-mini.png" alt="Les bûchettes individuelles" loading="lazy"></div>
         <div>
-          <p class="nl-kicker">Les bûchettes</p>
-          <h2 class="nl-h2">Les quatre parfums en individuel</h2>
+          <h2 class="nl-h2">Les <b>bûchettes</b> individuelles</h2>
           <p class="nl-intro">Praliné, chocolat, fruits rouges et exotique, en format individuel.</p>
           <div class="nl-pricetag"><b>6,00 €</b><span>la bûchette individuelle</span></div>
         </div>
@@ -2154,10 +2145,11 @@
     </section>
 
     <section class="nl-sec nl-ice">
+      <img class="dc-cone" src="noel-deco-pomme-de-pin.png" alt="" aria-hidden="true" loading="lazy">
       <div class="nl-in">
         <div class="ph"><img src="noel-buches-glacees.png" alt="Nos trois bûches glacées" loading="lazy"></div>
         <div>
-          <h2 class="nl-h2 nl-big">Nos bûches glacées</h2>
+          <h2 class="nl-h2 nl-big">Nos <b>bûches glacées</b></h2>
           <p class="nl-intro">Pour terminer le repas en fraîcheur. Une seule taille, pour 5 à 6 personnes.</p>
           <ul class="nl-flavors">
             <li>Poire &amp; Caramel</li>
@@ -2169,10 +2161,10 @@
       </div>
     </section>
 
-    <section class="nl-sec">
+    <section class="nl-sec alt">
+      <div class="dc-garland" aria-hidden="true"></div>
       <div class="nl-in">
-        <p class="nl-kicker">Nos délices sucrés</p>
-        <h2 class="nl-h2">Pour accompagner le dessert</h2>
+        <h2 class="nl-h2">Nos <b>plaisirs sucrés</b></h2>
         <p class="nl-intro">Un plateau de petits fours frais et nos boîtes de macarons.</p>
         <div class="nl-items">
           <div class="nl-item"><div class="ph"><img src="noel-plateau-petits-fours.png" alt="Plateau de petits fours frais sucrés" style="object-position:center 72%" loading="lazy"></div><div class="tx"><h3>Plateau de petits fours frais sucrés</h3><p class="dsc">Un assortiment sucré pour vos réceptions.</p><div class="pr"><span>20 pièces</span><b>22,00 €</b></div></div></div>
@@ -2182,11 +2174,10 @@
       </div>
     </section>
 
-    <section class="nl-sec nl-salty">
+    <section class="nl-sec has-trees nl-salty">
       <div class="nl-in">
-        <p class="nl-kicker">Nos délices salés</p>
-        <h2 class="nl-h2">Pour l’apéritif</h2>
-        <p class="nl-intro">À partager autour de la table des fêtes.</p>
+        <h2 class="nl-h2">Nos <b>gourmandises salées</b></h2>
+        <p class="nl-intro">Pour l’apéritif, à partager autour de la table des fêtes.</p>
         <div class="nl-items two">
           <div class="nl-item"><div class="tx"><h3>Brochette de pains surprise</h3><div class="pr"><span>9 pièces</span><b>10,00 €</b></div></div></div>
           <div class="nl-item"><div class="tx"><h3>Plateau de petits fours chauds</h3>
@@ -2194,13 +2185,14 @@
             <div class="pr"><span>32 pièces</span><b>28,00 €</b></div></div></div>
         </div>
       </div>
+      <img class="dc-tree l" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy">
     </section>
 
-    <section class="nl-sec">
+    <section class="nl-sec alt">
+      <img class="dc-branch" src="noel-deco-branche.png" alt="" aria-hidden="true" loading="lazy">
       <div class="nl-in">
-        <p class="nl-kicker">Nos pains spéciaux</p>
-        <h2 class="nl-h2">Les pains de fêtes</h2>
-        <p class="nl-intro">Nos pains aux fruits, aux graines et aux épices, pour la table de Noël.</p>
+        <h2 class="nl-h2">Nos <b>pains de fêtes</b></h2>
+        <p class="nl-intro">Nos pains spéciaux : aux fruits, aux graines et aux épices, pour la table de Noël.</p>
         <div class="nl-bread-ph">
           <figure><div class="ph"><img src="noel-pain-bucheron.png" alt="Le Bûcheron" loading="lazy"></div><figcaption>Le Bûcheron</figcaption></figure>
           <figure><div class="ph"><img src="noel-pain-seigle-citron.png" alt="Pain seigle citron" loading="lazy"></div><figcaption>Seigle citron</figcaption></figure>
@@ -2228,8 +2220,7 @@
 
     <section class="nl-sec nl-hours">
       <div class="nl-in">
-        <p class="nl-kicker">Informations pratiques</p>
-        <h2 class="nl-h2">Horaires exceptionnels des fêtes</h2>
+        <h2 class="nl-h2">Nos <b>horaires</b> des fêtes</h2>
         <p class="nl-intro">Les autres jours, nos horaires habituels s’appliquent.</p>
         <div class="nl-days">
           <div class="nl-day">
@@ -2247,12 +2238,14 @@
     </section>
 
     <section class="nl-final">
+      <div class="dc-garland" aria-hidden="true"></div>
       <div class="nl-in">
-        <h2>Commandez dès maintenant</h2>
-        <p>Dernier délai : dimanche 20 décembre à 13h00 pour Noël, dimanche 27 décembre à 13h00 pour le Nouvel An.<br>Commandes uniquement par téléphone.</p>
+        <h2>Appelez pour commander</h2>
         <a href="tel:0130555394" class="big">01 30 55 53 94</a>
+        <p><b>Fin de prise de commande</b><br>Noël : <b>dimanche 20 décembre</b>, 13h00<br>Nouvel an : <b>dimanche 27 décembre</b>, 13h00<br>Commandes uniquement par téléphone.</p>
         <p class="addr">Aux Plaisirs des Clayes · 119 rue Henri Prou, 78340 Les Clayes-sous-Bois</p>
       </div>
+      <img class="dc-tree l" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree l2 sm flip" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r2 sm" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy">
     </section>
 
    </div>

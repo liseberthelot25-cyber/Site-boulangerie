@@ -554,6 +554,21 @@
   .nl-chips { list-style: none; padding: 0; margin: 0 0 14px; display: flex; flex-wrap: wrap; gap: 8px; }
   .nl-chips li { font-size: 12.5px; color: var(--m); background: var(--s); border-radius: 14px; padding: 6px 12px; }
   .has-trees { padding-bottom: 118px; }
+  .nl-item .duo-ph { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 14px 0 18px; }
+  .nl-item .duo-ph figure { margin: 0; }
+  .nl-item .duo-ph .ph { aspect-ratio: 1 / 1.05; border-radius: 14px; }
+  .nl-item .duo-ph figcaption { padding-top: 10px; text-align: center; font-size: 12.5px; line-height: 1.5; color: var(--m); }
+  .nl-item .duo-ph figcaption b { display: block; font-family: 'Playfair Display', serif; font-size: 18px; color: var(--n); margin-bottom: 3px; }
+  @media (min-width: 700px) {
+    .nl-item.wide { grid-column: 1 / -1; }
+    .nl-item.wide:not(.duo) { display: grid; grid-template-columns: 1fr 1fr; align-items: center; }
+    .nl-item.wide:not(.duo) .ph { aspect-ratio: auto; height: 100%; min-height: 280px; }
+    .nl-item.wide:not(.duo) .tx { padding: 28px 34px; }
+    .nl-item.duo .tx { padding: 30px 34px 28px; max-width: 760px; margin: 0 auto; }
+    .nl-item .duo-ph { gap: 24px; }
+    .nl-item .duo-ph figcaption { font-size: 14px; }
+    .nl-item .duo-ph figcaption b { font-size: 22px; }
+  }
   @media (min-width: 700px) { .nl-items { grid-template-columns: repeat(3, 1fr); gap: 20px; } .nl-items.two { grid-template-columns: repeat(2, 1fr); } }
 
   /* pains */
@@ -760,8 +775,17 @@
         <h2 class="nl-h2">Nos <b>gourmandises salées</b></h2>
         <p class="nl-intro">Pour l’apéritif, à partager autour de la table des fêtes.</p>
         <div class="nl-items two">
-          <div class="nl-item"><div class="ph"><img src="noel-pains-surprise.jpg" alt="Brochettes de pains surprise" style="object-position:center 55%" loading="lazy"></div><div class="tx"><h3>Brochette de pains surprise</h3><div class="pr"><span>9 pièces</span><b>10,00 €</b></div></div></div>
-          <div class="nl-item"><div class="ph"><img src="noel-plateau-fours-sales.jpg" alt="Plateau de petits fours salés" style="object-position:center 55%" loading="lazy"></div><div class="tx"><h3>Plateau de petits fours chauds</h3>
+          <div class="nl-item wide duo"><div class="tx">
+            <h3>Pains surprise</h3>
+            <p class="dsc">Deux saveurs à partager : la Terre et la Mer.</p>
+            <div class="duo-ph">
+              <figure><div class="ph"><img src="noel-pain-surprise-terre.jpg" alt="Pain surprise Terre : jambon de pays, crème de chèvre, houmous pesto, copa et parmesan" loading="lazy"></div>
+                <figcaption><b>Terre</b><span>Jambon de pays &amp; crème de chèvre<br>Houmous pesto<br>Copa &amp; parmesan</span></figcaption></figure>
+              <figure><div class="ph"><img src="noel-pain-surprise-mer.jpg" alt="Pain surprise Mer : saumon fumé et rillette de saumon" loading="lazy"></div>
+                <figcaption><b>Mer</b><span>Saumon fumé &amp; rillette de saumon</span></figcaption></figure>
+            </div>
+            <div class="pr"><span>24 pièces</span><b>21,00 €</b></div></div></div>
+          <div class="nl-item wide"><div class="ph"><img src="noel-plateau-fours-sales.jpg" alt="Plateau de petits fours salés" style="object-position:center 55%" loading="lazy"></div><div class="tx"><h3>Plateau de petits fours chauds</h3>
             <ul class="nl-chips"><li>Mini-quiches</li><li>Mini-pizzas</li><li>Mini croque-monsieur</li><li>Feuilletés saucisse</li><li>Feuilletés viande</li><li>Gougères</li></ul>
             <div class="pr"><span>32 pièces</span><b>28,00 €</b></div></div></div>
         </div>

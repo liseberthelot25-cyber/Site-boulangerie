@@ -507,6 +507,14 @@
   .nl-pairs .pp { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .nl-pairs .nl-card h3 { font-size: 26px; }
   @media (min-width: 860px) { .nl-pairs { grid-template-columns: 1fr 1fr; gap: 48px 36px; } .nl-pairs .pp { gap: 14px; } }
+  .nl-cdesc { font-size: 14px; line-height: 1.55; color: var(--m); text-align: center; margin: 8px auto 0; max-width: 420px; }
+  .nl-sig { display: grid; grid-template-columns: 1fr; gap: 18px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 26px 24px; margin-top: 40px; text-align: center; }
+  .nl-sig .ph { max-width: 300px; margin: 0 auto; }
+  .nl-sig .ph img { width: 100%; height: auto; display: block; }
+  .nl-sig h3 { font-size: 26px; line-height: 1.15; font-weight: 700; margin: 4px 0 0; }
+  .nl-sig .nl-kicker { margin: 0; }
+  .nl-sig .nl-pricetag { margin: 16px auto 0; justify-content: center; }
+  @media (min-width: 860px) { .nl-sig { grid-template-columns: 0.9fr 1.1fr; gap: 40px; padding: 34px 40px; text-align: left; } .nl-sig .nl-cdesc { text-align: left; margin-left: 0; } .nl-sig .nl-pricetag { margin-left: 0; justify-content: flex-start; } }
   .nl-prices { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 26px 24px; margin-top: 34px; }
   .nl-prices h3 { font-size: 24px; font-weight: 700; margin: 0 0 4px; }
   .nl-prices p.sm { font-size: 13px; color: var(--m); margin: 0 0 14px; }
@@ -678,10 +686,19 @@
         <h2 class="nl-h2">Nos <b>bûches</b></h2>
         <p class="nl-intro">À commander avant le 20 décembre 13h00. Chaque bûche est présentée entière et à la coupe, au même tarif pour les quatre parfums.</p>
         <div class="nl-pairs">
-          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-praline.png" alt="Bûche Praliné" loading="lazy"></div><div class="ph"><img src="noel-decoupe-praline.png" alt="Coupe de la bûche praliné" loading="lazy"></div></div><h3>Bûche Praliné</h3></div>
-          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-chocolat.png" alt="Bûche Chocolat" loading="lazy"></div><div class="ph"><img src="noel-decoupe-chocolat.png" alt="Coupe de la bûche chocolat" loading="lazy"></div></div><h3>Bûche Chocolat</h3></div>
-          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-fruits-rouges.png" alt="Bûche Fruits Rouges" loading="lazy"></div><div class="ph"><img src="noel-decoupe-fruits-rouges.png" alt="Coupe de la bûche fruits rouges" loading="lazy"></div></div><h3>Bûche Fruits Rouges</h3></div>
-          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-exotique.png" alt="Bûche Exotique" loading="lazy"></div><div class="ph"><img src="noel-decoupe-exotique.png" alt="Coupe de la bûche exotique" loading="lazy"></div></div><h3>Bûche Exotique</h3></div>
+          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-praline.png" alt="Bûche Praliné" loading="lazy"></div><div class="ph"><img src="noel-decoupe-praline.png" alt="Coupe de la bûche praliné" loading="lazy"></div></div><h3>Bûche Praliné</h3><p class="nl-cdesc">Mousse vanille, cœur praliné, biscuit dacquoise et croustillant noisette.</p></div>
+          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-chocolat.png" alt="Bûche Chocolat" loading="lazy"></div><div class="ph"><img src="noel-decoupe-chocolat.png" alt="Coupe de la bûche chocolat" loading="lazy"></div></div><h3>Bûche Chocolat</h3><p class="nl-cdesc">Crémeux chocolat au lait, mousse royale, biscuit moelleux cacao et croustillant cacao à la fleur de sel.</p></div>
+          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-fruits-rouges.png" alt="Bûche Fruits Rouges" loading="lazy"></div><div class="ph"><img src="noel-decoupe-fruits-rouges.png" alt="Coupe de la bûche fruits rouges" loading="lazy"></div></div><h3>Bûche Fruits Rouges</h3><p class="nl-cdesc">Mousse vanille, compotée de fruits rouges, biscuit pistache et croustillant chocolat blanc.</p></div>
+          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-exotique.png" alt="Bûche Exotique" loading="lazy"></div><div class="ph"><img src="noel-decoupe-exotique.png" alt="Coupe de la bûche exotique" loading="lazy"></div></div><h3>Bûche Exotique</h3><p class="nl-cdesc">Mousse vanille, compotée ananas-mangue, crémeux passion, biscuit coco et croustillant chocolat blanc.</p></div>
+        </div>
+        <div class="nl-sig">
+          <div class="ph"><img src="noel-deco-buche.png" alt="La Bûche Signature Poire &amp; Caramel" loading="lazy"></div>
+          <div class="tx">
+            <p class="nl-kicker">Notre signature</p>
+            <h3>Bûche Signature <b>Poire &amp; Caramel</b></h3>
+            <p class="nl-cdesc">Mousse vanille, compotée de poire, biscuit dacquoise, croustillant Éclat et caramel au beurre salé.</p>
+            <div class="nl-pricetag"><b>35,00 €</b><span>4 à 5 personnes</span></div>
+          </div>
         </div>
         <div class="nl-prices">
           <div class="pl">

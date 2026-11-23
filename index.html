@@ -554,10 +554,14 @@
   .nl-chips { list-style: none; padding: 0; margin: 0 0 14px; display: flex; flex-wrap: wrap; gap: 8px; }
   .nl-chips li { font-size: 12.5px; color: var(--m); background: var(--s); border-radius: 14px; padding: 6px 12px; }
   .has-trees { padding-bottom: 118px; }
-  .nl-item .duo-ph { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 14px 0 18px; }
-  .nl-item .duo-ph figure { margin: 0; }
+  .nl-item .duo-ph { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 14px 0 4px; }
+  .nl-item .duo-ph figure { margin: 0; display: flex; flex-direction: column; }
+  .nl-item .duo-ph figcaption { flex: 1; display: flex; flex-direction: column; }
+  .nl-item .duo-ph figcaption em { margin-top: auto !important; }
   .nl-item .duo-ph .ph { aspect-ratio: 1 / 1.05; border-radius: 14px; }
   .nl-item .duo-ph figcaption { padding-top: 10px; text-align: center; font-size: 12.5px; line-height: 1.5; color: var(--m); }
+  .nl-item .duo-ph figcaption em { display: block; margin-top: 9px; padding-top: 9px; border-top: 1px solid var(--line); font-size: 13px; }
+  .nl-item .duo-ph figcaption strong { font-family: 'Manrope', sans-serif; font-size: 18px; color: var(--n); font-style: normal; margin-left: 4px; }
   .nl-item .duo-ph figcaption b { display: block; font-family: 'Playfair Display', serif; font-size: 18px; color: var(--n); margin-bottom: 3px; }
   @media (min-width: 700px) {
     .nl-item.wide { grid-column: 1 / -1; }
@@ -660,7 +664,7 @@
           <img class="hn-logo" src="noel-deco-logo.png" alt="Aux Plaisirs des Clayes · Boulanger, pâtissier, chocolatier" loading="eager">
           <h1>Joyeuses fêtes</h1>
           <p class="hn-sub">Notre collection 2026</p>
-          <p class="hn-lead">Bûches, plateaux de fêtes, douceurs et pains spéciaux, faits maison. Commandes par téléphone jusqu’au dimanche 20 décembre, 13h.</p>
+          <p class="hn-lead">Bûches, plateaux de fêtes, douceurs et pains spéciaux, faits maison. Commandes en boutique ou par téléphone jusqu’au dimanche 20 décembre, 13h.</p>
           <div class="hn-cta">
             <a href="#noel-buches" data-nav-anchor="home:noel-buches" class="nl-btn">Découvrir la collection</a>
             <a href="tel:0130555394" class="nl-link">Commander : 01 30 55 53 94</a>
@@ -692,7 +696,7 @@
           <div><span class="lb">Commandes de Noël</span><span class="dt">Dimanche 20 décembre</span><span class="hr">Dernier délai à 13h00</span></div>
           <div><span class="lb">Commandes du Nouvel An</span><span class="dt">Dimanche 27 décembre</span><span class="hr">Dernier délai à 13h00</span></div>
         </div>
-        <p class="tel-line">Commandes uniquement par téléphone<br><a href="tel:0130555394">01 30 55 53 94</a></p>
+        <p class="tel-line">Commandez en boutique ou par téléphone<br><a href="tel:0130555394">01 30 55 53 94</a></p>
       </div>
     </div>
 
@@ -701,17 +705,17 @@
         <h2 class="nl-h2">Nos <b>bûches</b></h2>
         <p class="nl-intro">À commander avant le 20 décembre 13h00. Chaque bûche est présentée entière et à la coupe, au même tarif pour les quatre parfums.</p>
         <div class="nl-pairs">
-          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-praline.png" alt="Bûche Praliné" loading="lazy"></div><div class="ph"><img src="noel-decoupe-praline.png" alt="Coupe de la bûche praliné" loading="lazy"></div></div><h3>Bûche Praliné</h3><p class="nl-cdesc">Mousse vanille, cœur praliné, biscuit dacquoise et croustillant noisette.</p></div>
-          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-chocolat.png" alt="Bûche Chocolat" loading="lazy"></div><div class="ph"><img src="noel-decoupe-chocolat.png" alt="Coupe de la bûche chocolat" loading="lazy"></div></div><h3>Bûche Chocolat</h3><p class="nl-cdesc">Crémeux chocolat au lait, mousse royale, biscuit moelleux cacao et croustillant cacao à la fleur de sel.</p></div>
-          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-fruits-rouges.png" alt="Bûche Fruits Rouges" loading="lazy"></div><div class="ph"><img src="noel-decoupe-fruits-rouges.png" alt="Coupe de la bûche fruits rouges" loading="lazy"></div></div><h3>Bûche Fruits Rouges</h3><p class="nl-cdesc">Mousse vanille, compotée de fruits rouges, biscuit pistache et croustillant chocolat blanc.</p></div>
-          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-exotique.png" alt="Bûche Exotique" loading="lazy"></div><div class="ph"><img src="noel-decoupe-exotique.png" alt="Coupe de la bûche exotique" loading="lazy"></div></div><h3>Bûche Exotique</h3><p class="nl-cdesc">Mousse vanille, compotée ananas-mangue, crémeux passion, biscuit coco et croustillant chocolat blanc.</p></div>
+          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-praline.png" alt="Bûche Praliné" loading="lazy"></div><div class="ph"><img src="noel-decoupe-praline.png" alt="Coupe de la bûche praliné" loading="lazy"></div></div><h3>Bûche Praliné</h3><p class="nl-cdesc">Sabayon vanille, cœur praliné, biscuit dacquoise &amp; croustillant noisette.</p></div>
+          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-chocolat.png" alt="Bûche Chocolat" loading="lazy"></div><div class="ph"><img src="noel-decoupe-chocolat.png" alt="Coupe de la bûche chocolat" loading="lazy"></div></div><h3>Bûche Chocolat</h3><p class="nl-cdesc">Crémeux chocolat au lait, mousse au chocolat, biscuit &amp; croustillant cacao à la fleur de sel.</p></div>
+          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-fruits-rouges.png" alt="Bûche Fruits Rouges" loading="lazy"></div><div class="ph"><img src="noel-decoupe-fruits-rouges.png" alt="Coupe de la bûche fruits rouges" loading="lazy"></div></div><h3>Bûche Fruits Rouges</h3><p class="nl-cdesc">Bavaroise vanille, compotée de fruits rouges, biscuit pistache &amp; croustillant.</p></div>
+          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-exotique.png" alt="Bûche Exotique" loading="lazy"></div><div class="ph"><img src="noel-decoupe-exotique.png" alt="Coupe de la bûche exotique" loading="lazy"></div></div><h3>Bûche Exotique</h3><p class="nl-cdesc">Sabayon vanille, compotée ananas-mangue, crémeux passion, biscuit coco &amp; croustillant.</p></div>
         </div>
         <div class="nl-sig">
           <div class="ph"><img src="noel-deco-buche.png" alt="La Bûche Signature Poire &amp; Caramel" loading="lazy"></div>
           <div class="tx">
             <p class="nl-kicker">Notre signature</p>
             <h3>Bûche Signature <b>Poire &amp; Caramel</b></h3>
-            <p class="nl-cdesc">Mousse vanille, compotée de poire, biscuit dacquoise, croustillant crumble noisette et caramel au beurre salé.</p>
+            <p class="nl-cdesc">Sabayon vanille, compotée de poire, biscuit dacquoise, croustillant crumble noisettes &amp; caramel au beurre salé.</p>
             <div class="nl-pricetag"><b>35,00 €</b><span>4 à 5 personnes</span></div>
           </div>
         </div>
@@ -763,7 +767,7 @@
         <h2 class="nl-h2">Nos <b>plaisirs sucrés</b></h2>
         <p class="nl-intro">Un plateau de petits fours frais et nos boîtes de macarons.</p>
         <div class="nl-items">
-          <div class="nl-item"><div class="ph"><img src="noel-plateau-petits-fours.png" alt="Plateau de petits fours frais sucrés" style="object-position:center 72%" loading="lazy"></div><div class="tx"><h3>Plateau de petits fours frais sucrés</h3><p class="dsc">Un assortiment sucré pour vos réceptions.</p><div class="pr"><span>20 pièces</span><b>22,00 €</b></div></div></div>
+          <div class="nl-item"><div class="ph"><img src="noel-plateau-petits-fours.png" alt="Plateau de petits fours frais sucrés" style="object-position:center 72%" loading="lazy"></div><div class="tx"><h3>Petits fours frais sucrés</h3><p class="dsc">Un assortiment sucré pour vos réceptions.</p><div class="pr"><span>20 pièces</span><b>22,00 €</b></div></div></div>
           <div class="nl-item"><div class="ph"><img src="grande-boite-de-macaron.png" alt="Grande boîte de macarons" loading="lazy"></div><div class="tx"><h3>Grande boîte de macarons</h3><p class="dsc">Un assortiment de nos macarons du moment.</p><div class="pr"><span>15 pièces</span><b>17,00 €</b></div></div></div>
           <div class="nl-item"><div class="ph"><img src="petite-boite-de-macarons.png" alt="Petite boîte de macarons" loading="lazy"></div><div class="tx"><h3>Petite boîte de macarons</h3><p class="dsc">Un assortiment de nos macarons du moment.</p><div class="pr"><span>8 pièces</span><b>10,00 €</b></div></div></div>
         </div>
@@ -777,15 +781,14 @@
         <div class="nl-items two">
           <div class="nl-item wide duo"><div class="tx">
             <h3>Pains surprise</h3>
-            <p class="dsc">Deux saveurs à partager : la Terre et la Mer.</p>
+            <p class="dsc">Deux saveurs à partager : la Mer et la Terre.</p>
             <div class="duo-ph">
-              <figure><div class="ph"><img src="noel-pain-surprise-terre.jpg" alt="Pain surprise Terre : jambon de pays, crème de chèvre, houmous pesto, copa et parmesan" loading="lazy"></div>
-                <figcaption><b>Terre</b><span>Jambon de pays &amp; crème de chèvre<br>Houmous pesto<br>Copa &amp; parmesan</span></figcaption></figure>
-              <figure><div class="ph"><img src="noel-pain-surprise-mer.jpg" alt="Pain surprise Mer : saumon fumé et rillette de saumon" loading="lazy"></div>
-                <figcaption><b>Mer</b><span>Saumon fumé &amp; rillette de saumon</span></figcaption></figure>
-            </div>
-            <div class="pr"><span>24 pièces</span><b>21,00 €</b></div></div></div>
-          <div class="nl-item wide"><div class="ph"><img src="noel-plateau-fours-sales.jpg" alt="Plateau de petits fours salés" style="object-position:center 55%" loading="lazy"></div><div class="tx"><h3>Plateau de petits fours chauds</h3>
+              <figure><div class="ph"><img src="noel-pain-surprise-mer.jpg" alt="Pain surprise Mer : saumon fumé et rillettes de saumon" loading="lazy"></div>
+                <figcaption><b>Pain surprise Mer</b><span>Saumon fumé &amp; rillettes de saumon</span><em>24 pièces · <strong>21,00 €</strong></em></figcaption></figure>
+              <figure><div class="ph"><img src="noel-pain-surprise-terre.jpg" alt="Pain surprise Terre : jambon de pays, crème de chèvre, houmous, pesto, coppa et parmesan" loading="lazy"></div>
+                <figcaption><b>Pain surprise Terre</b><span>Jambon de pays &amp; crème de chèvre<br>Houmous &amp; pesto<br>Coppa &amp; parmesan</span><em>24 pièces · <strong>21,00 €</strong></em></figcaption></figure>
+            </div></div></div>
+          <div class="nl-item wide"><div class="ph"><img src="noel-plateau-fours-sales.jpg" alt="Plateau de petits fours salés" style="object-position:center 55%" loading="lazy"></div><div class="tx"><h3>Petits fours salés</h3>
             <ul class="nl-chips"><li>Mini-quiches</li><li>Mini-pizzas</li><li>Mini croque-monsieur</li><li>Feuilletés saucisse</li><li>Feuilletés viande</li><li>Gougères</li></ul>
             <div class="pr"><span>32 pièces</span><b>28,00 €</b></div></div></div>
         </div>
@@ -799,9 +802,9 @@
         <h2 class="nl-h2">Nos <b>pains de fêtes</b></h2>
         <p class="nl-intro">Nos pains spéciaux : aux fruits, aux graines et aux épices, pour la table de Noël.</p>
         <div class="nl-bread-ph">
-          <figure><div class="ph"><img src="noel-pain-seigle-citron.png" alt="Pain seigle citron" loading="lazy"></div><figcaption>Pain seigle citron</figcaption></figure>
+          <figure><div class="ph"><img src="noel-pain-seigle-citron.png" alt="Pain de seigle citron" loading="lazy"></div><figcaption>Pain de seigle citron</figcaption></figure>
           <figure><div class="ph"><img src="noel-pain-complet.jpg" alt="Pain complet" loading="lazy"></div><figcaption>Pain complet</figcaption></figure>
-          <figure><div class="ph"><img src="noel-pain-7-cereales.jpg" alt="Pain 7 céréales, noix et noisettes" loading="lazy"></div><figcaption>Pain 7 céréales, noix et noisettes</figcaption></figure>
+          <figure><div class="ph"><img src="noel-pain-7-cereales.jpg" alt="Pain aux 6 céréales, noix et noisettes" loading="lazy"></div><figcaption>Pain aux 6 céréales, noix et noisettes</figcaption></figure>
           <figure><div class="ph"><img src="noel-pain-ecureuil.png" alt="L’Écureuil" loading="lazy"></div><figcaption>L’Écureuil</figcaption></figure>
           <figure><div class="ph"><img src="noel-pain-campagne.jpg" alt="Pain de campagne" loading="lazy"></div><figcaption>Pain de campagne</figcaption></figure>
           <figure><div class="ph"><img src="noel-pain-bucheron.png" alt="Le Bûcheron" loading="lazy"></div><figcaption>Le Bûcheron</figcaption></figure>
@@ -809,18 +812,18 @@
         <ul class="nl-table">
           <li class="th"><span>Produit</span><span>Poids</span><span>Prix</span></li>
           <li><span class="t-n">Pain de seigle</span><span class="t-w">350 g</span><span class="t-p">2,80 €</span></li>
-          <li><span class="t-n">Pain seigle citron</span><span class="t-w">350 g</span><span class="t-p">3,50 €</span></li>
+          <li><span class="t-n">Pain de seigle citron</span><span class="t-w">350 g</span><span class="t-p">3,50 €</span></li>
           <li><span class="t-n">Pain complet</span><span class="t-w">350 g</span><span class="t-p">2,80 €</span></li>
-          <li><span class="t-n">Pain châtaigne figue</span><span class="t-w">350 g</span><span class="t-p">5,30 €</span></li>
-          <li><span class="t-n">Pain 7 céréales, noix et noisettes</span><span class="t-w">350 g</span><span class="t-p">4,60 €</span></li>
-          <li><span class="t-n">L’Écureuil</span><span class="t-w">350 g</span><span class="t-p">3,50 €</span></li>
+          <li><span class="t-n">Pain aux châtaignes &amp; aux figues</span><span class="t-w">350 g</span><span class="t-p">5,30 €</span></li>
+          <li><span class="t-n">Pain aux 6 céréales, noix &amp; noisettes</span><span class="t-w">350 g</span><span class="t-p">4,60 €</span></li>
+          <li><span class="t-n">L’Écureuil</span><span class="t-w">350 g</span><span class="t-p">4,60 €</span></li>
           <li><span class="t-n">Pain d’épices</span><span class="t-w">350 g</span><span class="t-p">3,50 €</span></li>
-          <li><span class="t-n">Pain de campagne</span><span class="t-w">500 g</span><span class="t-p">2,80 €</span></li>
+          <li><span class="t-n">Pain de campagne</span><span class="t-w">350 g</span><span class="t-p">1,60 €</span></li>
           <li><span class="t-n">Le Bûcheron</span><span class="t-w">500 g</span><span class="t-p">4,50 €</span></li>
-          <li><span class="t-n">Pain de mie</span><span class="t-w">300 g</span><span class="t-p">2,50 €</span></li>
-          <li><span class="t-n">Brioche gourmande</span><span class="t-w">300 g</span><span class="t-p">4,50 €</span></li>
+          <li><span class="t-n">Pain de mie</span><span class="t-w">350 g</span><span class="t-p">2,50 €</span></li>
+          <li><span class="t-n">Brioche</span><span class="t-w">300 g</span><span class="t-p">4,80 €</span></li>
           <li><span class="t-n">Pain individuel tradition</span><span class="t-w">À la pièce</span><span class="t-p">0,40 €</span></li>
-          <li><span class="t-n">Pain individuel aux graines</span><span class="t-w">À la pièce</span><span class="t-p">0,50 €</span></li>
+          <li><span class="t-n">Pain individuel graines</span><span class="t-w">À la pièce</span><span class="t-p">0,50 €</span></li>
           <li><span class="t-n">Panettone</span><span class="t-w">400 g</span><span class="t-p">14,00 €</span></li>
         </ul>
       </div>
@@ -848,9 +851,9 @@
     <section class="nl-final">
       <div class="dc-garland" aria-hidden="true"></div>
       <div class="nl-in">
-        <h2>Appelez pour commander</h2>
+        <h2>Commandez en boutique ou par téléphone</h2>
         <a href="tel:0130555394" class="big">01 30 55 53 94</a>
-        <p><b>Fin de prise de commande</b><br>Noël : <b>dimanche 20 décembre</b>, 13h00<br>Nouvel an : <b>dimanche 27 décembre</b>, 13h00<br>Commandes uniquement par téléphone.</p>
+        <p><b>Fin de prise de commande</b><br>Noël : <b>dimanche 20 décembre</b>, 13h00<br>Nouvel an : <b>dimanche 27 décembre</b>, 13h00</p>
         <p class="addr">Aux Plaisirs des Clayes · 119 rue Henri Prou, 78340 Les Clayes-sous-Bois</p>
       </div>
       <img class="dc-tree l" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree l2 sm flip" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r2 sm" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy">
@@ -2279,7 +2282,7 @@
     home: { title: "Aux Plaisirs des Clayes – Boulangerie-Pâtisserie artisanale aux Clayes-sous-Bois", description: "Boulangerie-pâtisserie artisanale familiale aux Clayes-sous-Bois (Yvelines). Pain, pâtisserie, viennoiserie et snacking faits maison. Appelez pour commander." },
     maison: { title: "Notre histoire – Boulangerie-Pâtisserie familiale aux Clayes-sous-Bois", description: "Découvrez l'histoire et le savoir-faire familial d'Aux Plaisirs des Clayes, boulangerie-pâtisserie artisanale aux Clayes-sous-Bois, Yvelines." },
     produits: { title: "Pain, Pâtisserie, Snacking & Événements – Les Clayes-sous-Bois", description: "Pain artisanal, pâtisserie signature, viennoiserie, snacking et créations pour événements (pièces montées, number cakes) aux Clayes-sous-Bois." },
-    noel: { title: "Noël 2026 – Bûches, plateaux de fêtes et pains spéciaux – Les Clayes-sous-Bois", description: "Collection de Noël 2026 d'Aux Plaisirs des Clayes : bûches pâtissières et glacées, Bûche Signature Poire & Caramel, petits fours, macarons, pains spéciaux. Commandes par téléphone." },
+    noel: { title: "Noël 2026 – Bûches, plateaux de fêtes et pains spéciaux – Les Clayes-sous-Bois", description: "Collection de Noël 2026 d'Aux Plaisirs des Clayes : bûches pâtissières et glacées, Bûche Signature Poire & Caramel, petits fours, macarons, pains spéciaux. Commandes en boutique ou par téléphone." },
     boutique: { title: "Notre boutique aux Clayes-sous-Bois – Adresse & Horaires", description: "Boulangerie-pâtisserie artisanale au 119 rue Henri Prou, 78340 Les Clayes-sous-Bois. Horaires, accès et parking." },
     contact: { title: "Contact – Aux Plaisirs des Clayes, Les Clayes-sous-Bois", description: "Contactez notre boulangerie-pâtisserie artisanale aux Clayes-sous-Bois : téléphone, email, réseaux sociaux et formulaire de contact." }
   };

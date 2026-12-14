@@ -439,6 +439,25 @@
   }
 
 
+  /* --- pop-up compte à rebours des commandes de fêtes --- */
+  .cd-overlay { position: fixed; inset: 0; z-index: 350; display: flex; align-items: center; justify-content: center; padding: 20px; background: rgba(40,22,12,0.55); opacity: 0; visibility: hidden; transition: opacity .35s ease, visibility .35s ease; }
+  .cd-overlay.active { opacity: 1; visibility: visible; }
+  .cd-card { position: relative; width: 100%; max-width: 380px; text-align: center; background: #F4EBE1; color: #4E2916; border-radius: 26px; padding: 38px 28px 28px; box-shadow: 0 24px 60px rgba(30,15,8,0.38); transform: translateY(14px) scale(.97); transition: transform .4s cubic-bezier(.2,.8,.2,1); border: 1px solid #D2B9A3; }
+  .cd-overlay.active .cd-card { transform: none; }
+  .cd-card::before { content: ""; position: absolute; inset: 7px; border: 1px solid rgba(78,41,22,0.16); border-radius: 20px; pointer-events: none; }
+  .cd-close { position: absolute; top: 12px; right: 14px; width: 34px; height: 34px; border: 0; background: transparent; font-size: 26px; line-height: 1; color: #6F4B3A; cursor: pointer; border-radius: 50%; }
+  .cd-close:hover { background: rgba(78,41,22,0.08); }
+  .cd-kicker { font-family: 'Manrope', sans-serif; font-size: 11px; letter-spacing: 2.6px; text-transform: uppercase; font-weight: 700; color: #8A6A58; margin: 0 0 6px; }
+  .cd-j { font-family: 'Playfair Display', serif; font-weight: 700; font-size: 84px; line-height: 1; margin: 4px 0 6px; font-variant-numeric: lining-nums; color: #4E2916; }
+  .cd-title { font-family: 'Playfair Display', serif; font-size: 22px; line-height: 1.25; margin: 0 0 14px; font-weight: 500; }
+  .cd-title b { font-weight: 700; }
+  .cd-date { display: inline-block; font-family: 'Manrope', sans-serif; font-size: 13.5px; font-weight: 700; color: #F6EDE3; background: #4E2916; border-radius: 20px; padding: 8px 18px; margin: 0 0 20px; }
+  .cd-btns { display: flex; flex-direction: column; gap: 10px; }
+  .cd-btn { display: block; font-family: 'Manrope', sans-serif; font-size: 15px; font-weight: 700; text-decoration: none; border-radius: 999px; padding: 13px 20px; }
+  .cd-btn.primary { background: #4E2916; color: #F6EDE3; }
+  .cd-btn.ghost { color: #4E2916; border: 1px solid #D2B9A3; }
+  @media (prefers-reduced-motion: reduce) { .cd-overlay, .cd-card { transition: none; } }
+
   /* --- accueil Noël : raccourcis + légende signature --- */
   .hn-cap { position: relative; z-index: 5; margin: 0 auto; max-width: 200px; padding: 6px 0 30px; font-size: 14px; line-height: 1.6; color: var(--brown); }
   .hn-cap b { font-family: 'Playfair Display', serif; font-size: 17px; font-weight: 700; }
@@ -2193,6 +2212,20 @@
   <img id="lightboxImg" src="" alt="">
 </div>
 
+
+<div class="cd-overlay" id="cdOverlay" role="dialog" aria-modal="true" aria-labelledby="cdTitle" aria-hidden="true">
+  <div class="cd-card">
+    <button type="button" class="cd-close" id="cdClose" aria-label="Fermer">&times;</button>
+    <p class="cd-kicker" id="cdKicker">Commandes de Noël</p>
+    <div class="cd-j" id="cdJ">J-0</div>
+    <p class="cd-title" id="cdTitle">avant la fin des commandes</p>
+    <p class="cd-date" id="cdDate"></p>
+    <div class="cd-btns">
+      <a class="cd-btn primary" href="tel:0130555394">Commander : 01 30 55 53 94</a>
+      <a class="cd-btn ghost" href="#noel-buches" data-nav-anchor="home:noel-buches" id="cdSee">Voir la collection</a>
+    </div>
+  </div>
+</div>
 <script>
 (function () {
   var PAGE_META = {
@@ -2519,6 +2552,50 @@
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') closeLightbox();
   });
+
+  // --- pop-up "J-x" avant la fin des commandes de fêtes ---
+  (function () {
+    var overlay = document.getElementById('cdOverlay');
+    if (!overlay || NOEL_OVER) return;
+    var now = new Date();
+    var MOIS = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
+    var JOURS = ['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
+    // échéances : Noël puis Nouvel An (dernier délai à 13h00)
+    var DEADLINES = [
+      { label: 'Commandes de Noël', date: new Date(2026, 11, 20, 13, 0) },
+      { label: 'Commandes du Nouvel An', date: new Date(2026, 11, 27, 13, 0) }
+    ];
+    var target = null;
+    for (var i = 0; i < DEADLINES.length; i++) {
+      if (now.getTime() < DEADLINES[i].date.getTime()) { target = DEADLINES[i]; break; }
+    }
+    if (!target) return;
+    var d = target.date;
+    var today0 = new Date(now.getFullYear(), now.getMonth(), now.getDate()).getTime();
+    var day0 = new Date(d.getFullYear(), d.getMonth(), d.getDate()).getTime();
+    var days = Math.round((day0 - today0) / 86400000);
+    document.getElementById('cdKicker').textContent = target.label;
+    document.getElementById('cdJ').textContent = days > 0 ? 'J-' + days : 'Dernier jour !';
+    if (days === 0) document.getElementById('cdJ').style.fontSize = '46px';
+    document.getElementById('cdTitle').innerHTML = days > 0 ? 'avant la <b>fin des commandes</b>' : 'pour passer votre <b>commande</b>';
+    document.getElementById('cdDate').textContent = JOURS[d.getDay()].charAt(0).toUpperCase() + JOURS[d.getDay()].slice(1) + ' ' + d.getDate() + ' ' + MOIS[d.getMonth()] + ' · 13h00';
+
+    var KEY = 'cdSeen-' + d.getTime();
+    try { if (sessionStorage.getItem(KEY)) return; } catch (e) {}
+    function close() {
+      overlay.classList.remove('active');
+      overlay.setAttribute('aria-hidden', 'true');
+      try { sessionStorage.setItem(KEY, '1'); } catch (e) {}
+    }
+    document.getElementById('cdClose').addEventListener('click', close);
+    document.getElementById('cdSee').addEventListener('click', close);
+    overlay.addEventListener('click', function (e) { if (e.target === overlay) close(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && overlay.classList.contains('active')) close(); });
+    setTimeout(function () {
+      overlay.classList.add('active');
+      overlay.setAttribute('aria-hidden', 'false');
+    }, 1200);
+  })();
 })();
 </script>
 

@@ -513,6 +513,12 @@
   .nl-dl > div { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 18px 22px; }
   .nl-dl .lb { display: block; font-size: 10.5px; letter-spacing: 2px; text-transform: uppercase; color: var(--m); margin-bottom: 6px; font-weight: 700; }
   .nl-dl .dt { display: block; font-family: 'Playfair Display', serif; font-weight: 700; font-size: 24px; line-height: 1.15; color: var(--n); }
+  .nl-dl .tag { display: inline-block; margin-top: 12px; font-family: 'Manrope', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; text-transform: uppercase; border-radius: 14px; padding: 5px 12px; }
+  .nl-dl .done { opacity: .62; background: transparent; }
+  .nl-dl .done .dt, .nl-dl .done .hr { text-decoration: line-through; text-decoration-thickness: 2px; }
+  .nl-dl .done .tag { color: var(--m); border: 1px solid var(--line); }
+  .nl-dl .open { border-color: var(--n); box-shadow: 0 8px 22px rgba(78,41,22,0.12); }
+  .nl-dl .open .tag { color: #F6EDE3; background: var(--n); }
   .nl-dl .hr { display: block; font-size: 14px; color: var(--m); margin-top: 4px; }
   .nl-order .tel-line { font-size: 14px; color: var(--m); margin: 0; }
   .nl-order .tel-line a { display: inline-block; font-family: 'Playfair Display', serif; font-weight: 700; font-size: 34px; color: var(--n); text-decoration: none; border-bottom: 2px solid var(--gold); margin-top: 6px; }
@@ -683,7 +689,7 @@
           <img class="hn-logo" src="noel-deco-logo.png" alt="Aux Plaisirs des Clayes · Boulanger, pâtissier, chocolatier" loading="eager">
           <h1>Joyeuses fêtes</h1>
           <p class="hn-sub">Notre collection 2026</p>
-          <p class="hn-lead">Bûches, plateaux de fêtes, douceurs et pains spéciaux, faits maison. Commandes en boutique ou par téléphone jusqu’au dimanche 20 décembre, 13h.</p>
+          <p class="hn-lead">Bûches, plateaux de fêtes, douceurs et pains spéciaux, faits maison. Commandes du Nouvel An en boutique ou par téléphone jusqu’au dimanche 27 décembre, 13h.</p>
           <div class="hn-cta">
             <a href="#noel-buches" data-nav-anchor="home:noel-buches" class="nl-btn">Découvrir la collection</a>
             <a href="tel:0130555394" class="nl-link">Commander : 01 30 55 53 94</a>
@@ -710,10 +716,10 @@
       <div class="dc-garland" aria-hidden="true"></div>
       <div class="nl-in">
         <p class="nl-kicker">Commandes de fêtes</p>
-        <h2>Pensez à commander pour vos fêtes !</h2>
+        <h2>Pensez à commander pour le Nouvel An !</h2>
         <div class="nl-dl">
-          <div><span class="lb">Commandes de Noël</span><span class="dt">Dimanche 20 décembre</span><span class="hr">Dernier délai à 13h00</span></div>
-          <div><span class="lb">Commandes du Nouvel An</span><span class="dt">Dimanche 27 décembre</span><span class="hr">Dernier délai à 13h00</span></div>
+          <div class="done"><span class="lb">Commandes de Noël</span><span class="dt">Dimanche 20 décembre</span><span class="hr">Dernier délai à 13h00</span><span class="tag">Prise de commande terminée</span></div>
+          <div class="open"><span class="lb">Commandes du Nouvel An</span><span class="dt">Dimanche 27 décembre</span><span class="hr">Dernier délai à 13h00</span><span class="tag">Prise de commande ouverte</span></div>
         </div>
         <p class="tel-line">Commandez en boutique ou par téléphone<br><a href="tel:0130555394">01 30 55 53 94</a></p>
       </div>
@@ -722,7 +728,7 @@
     <section id="noel-buches" class="nl-sec">
       <div class="nl-in">
         <h2 class="nl-h2">Nos <b>bûches</b></h2>
-        <p class="nl-intro">À commander avant le 20 décembre 13h00. Chaque bûche est présentée entière et à la coupe, au même tarif pour les quatre parfums.</p>
+        <p class="nl-intro">À commander avant le 27 décembre 13h00 pour le Nouvel An. Chaque bûche est présentée entière et à la coupe, au même tarif pour les quatre parfums.</p>
         <div class="nl-pairs">
           <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-praline.png" alt="Bûche Praliné" loading="lazy"></div><div class="ph"><img src="noel-decoupe-praline.jpg" alt="Coupe de la bûche praliné" loading="lazy"></div></div><h3>Bûche Praliné</h3><p class="nl-cdesc">Sabayon vanille, cœur praliné, biscuit dacquoise &amp; croustillant noisette.</p></div>
           <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-chocolat.png" alt="Bûche Chocolat" loading="lazy"></div><div class="ph"><img src="noel-decoupe-chocolat.png" alt="Coupe de la bûche chocolat" loading="lazy"></div></div><h3>Bûche Chocolat</h3><p class="nl-cdesc">Crémeux chocolat au lait, mousse au chocolat, biscuit &amp; croustillant cacao à la fleur de sel.</p></div>
@@ -872,7 +878,7 @@
       <div class="nl-in">
         <h2>Commandez en boutique ou par téléphone</h2>
         <a href="tel:0130555394" class="big">01 30 55 53 94</a>
-        <p><b>Fin de prise de commande</b><br>Noël : <b>dimanche 20 décembre</b>, 13h00<br>Nouvel an : <b>dimanche 27 décembre</b>, 13h00</p>
+        <p><b>Fin de prise de commande</b><br><s>Noël : dimanche 20 décembre, 13h00</s><br>Nouvel an : <b>dimanche 27 décembre</b>, 13h00</p>
         <p class="addr">Aux Plaisirs des Clayes · 119 rue Henri Prou, 78340 Les Clayes-sous-Bois</p>
       </div>
       <img class="dc-tree l" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree l2 sm flip" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r2 sm" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy">
@@ -2560,9 +2566,8 @@
     var now = new Date();
     var MOIS = ['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
     var JOURS = ['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
-    // échéances : Noël puis Nouvel An (dernier délai à 13h00)
+    // échéance : Nouvel An (dernier délai à 13h00) — les commandes de Noël sont closes
     var DEADLINES = [
-      { label: 'Commandes de Noël', date: new Date(2026, 11, 20, 13, 0) },
       { label: 'Commandes du Nouvel An', date: new Date(2026, 11, 27, 13, 0) }
     ];
     var target = null;

@@ -461,6 +461,24 @@
   .cd-btn.ghost { color: #4E2916; border: 1px solid #D2B9A3; }
   @media (prefers-reduced-motion: reduce) { .cd-overlay, .cd-card { transition: none; } }
 
+  /* --- galette des rois --- */
+  .hn-galette { display: inline-block; margin: 0 0 20px; font-size: 14px; font-weight: 700; color: #4E2916; background: #F6E3B4; border: 1px solid #D9A94A; border-radius: 22px; padding: 10px 18px; text-decoration: none; }
+  .nl-galette { scroll-margin-top: 130px; }
+  .gl-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .gl-photos .ph { aspect-ratio: 3 / 4; overflow: hidden; border-radius: 16px; box-shadow: 0 10px 22px rgba(78,41,22,0.14); }
+  .gl-photos .ph:first-child { grid-column: 1 / -1; aspect-ratio: 4 / 3; }
+  .gl-photos img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .gl-feves { display: grid; gap: 20px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 20px; margin-top: 30px; text-align: center; }
+  .gl-feves .ph { max-width: 420px; width: 100%; margin: 0 auto; }
+  .gl-feves img { width: 100%; height: auto; display: block; border-radius: 14px; }
+  .gl-feves h3 { font-size: 26px; line-height: 1.2; font-weight: 700; margin: 0 0 10px; }
+  .gl-feves p { font-size: 14.5px; line-height: 1.7; color: var(--m); margin: 0; }
+  @media (min-width: 700px) {
+    .gl-photos { grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .gl-photos .ph:first-child { grid-column: auto; aspect-ratio: 3 / 4; }
+    .gl-feves { grid-template-columns: 1fr 1fr; gap: 36px; padding: 30px 36px; text-align: left; }
+  }
+
   /* --- accueil Noël : raccourcis + légende signature --- */
   .hn-cap { position: relative; z-index: 5; margin: 0 auto; max-width: 200px; padding: 6px 0 30px; font-size: 14px; line-height: 1.6; color: var(--brown); }
   .hn-cap b { font-family: 'Playfair Display', serif; font-size: 17px; font-weight: 700; }
@@ -698,6 +716,7 @@
           <h1>Joyeuses fêtes</h1>
           <p class="hn-sub">Notre collection 2026</p>
           <p class="hn-lead">Bûches, plateaux de fêtes, douceurs et pains spéciaux, faits maison. Commandes du Nouvel An en boutique ou par téléphone jusqu’au dimanche 27 décembre, 13h.</p>
+          <a href="#noel-galette" data-nav-anchor="home:noel-galette" class="hn-galette">👑 La galette des rois est arrivée !</a>
           <div class="hn-cta">
             <a href="#noel-buches" data-nav-anchor="home:noel-buches" class="nl-btn">Découvrir la collection</a>
             <a href="tel:0130555394" class="nl-link">Commander : 01 30 55 53 94</a>
@@ -709,8 +728,30 @@
       <p class="hn-cap"><b>La signature</b><br>Poire &amp; caramel, beurre salé<br><span class="rupture">Rupture de stock</span></p>
       <img class="dc-tree l" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree l2 sm flip" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r2 sm" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy">
     </div>
+    <!-- galette des rois : reste affichée après les fêtes (hors bloc data-noel) -->
+    <section id="noel-galette" class="nl nl-sec alt nl-galette">
+      <div class="nl-in">
+        <p class="nl-kicker">Nouveau en boutique</p>
+        <h2 class="nl-h2">La <b>galette des rois</b> est arrivée !</h2>
+        <p class="nl-intro">Elle vous attend en boutique, avec sa couronne.</p>
+        <div class="gl-photos">
+          <div class="ph"><img src="galette-couronnes.jpg" alt="Galettes des rois et couronnes en boutique" loading="lazy"></div>
+          <div class="ph"><img src="galette-grille.jpg" alt="Galettes des rois sortant du four" loading="lazy"></div>
+          <div class="ph"><img src="galette-rois.jpg" alt="Galette des rois dorée" loading="lazy"></div>
+        </div>
+        <div class="gl-feves">
+          <div class="ph"><img src="galette-feves-enfants.jpg" alt="Affiche en vitrine : les enfants ont dessiné nos fèves" loading="lazy"></div>
+          <div class="tx">
+            <h3>Les enfants des Clayes-sous-Bois ont dessiné nos fèves !</h3>
+            <p>Bravo à nos 10 petits artistes, et merci à tous les enfants qui ont participé.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <div class="nl" data-noel>
     <nav class="nl-jump" aria-label="La collection de Noël">
+      <a href="#noel-galette" data-nav-anchor="home:noel-galette">Galette</a>
       <a href="#noel-commandes" data-nav-anchor="home:noel-commandes">Commander</a>
       <a href="#noel-buches" data-nav-anchor="home:noel-buches">Bûches</a>
       <a href="#noel-glacees" data-nav-anchor="home:noel-glacees">Glacées</a>

@@ -543,6 +543,11 @@
   .nl-sig .nl-kicker { margin: 0; }
   .nl-sig .nl-pricetag { margin: 16px auto 0; justify-content: center; }
   @media (min-width: 860px) { .nl-sig { grid-template-columns: 0.9fr 1.1fr; gap: 40px; padding: 34px 40px; text-align: left; } .nl-sig .nl-cdesc { text-align: left; margin-left: 0; } .nl-sig .nl-pricetag { margin-left: 0; justify-content: flex-start; } }
+  .rupture { display: table; margin: 10px auto 0; font-family: 'Manrope', sans-serif; font-size: 11.5px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase; color: #FBEFE6; background: #9E2B25; border-radius: 16px; padding: 7px 15px; }
+  .hn-cap span.rupture { display: inline-block; background: #9E2B25; margin-top: 8px; }
+  .nl-card.out .ph img, .nl-sig.out .ph img { filter: grayscale(.85); opacity: .6; }
+  .nl-sig.out .nl-pricetag { opacity: .55; text-decoration: line-through; }
+  @media (min-width: 860px) { .nl-sig .rupture { margin-left: 0; } }
   .nl-prices { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 26px 24px; margin-top: 34px; }
   .nl-prices h3 { font-size: 24px; font-weight: 700; margin: 0 0 4px; }
   .nl-prices p.sm { font-size: 13px; color: var(--m); margin: 0 0 14px; }
@@ -701,7 +706,7 @@
         </div>
       </div>
       <div class="hn-scene"><img class="hn-buche" src="noel-deco-buche.png" alt="La Bûche Signature Poire &amp; Caramel" loading="eager"></div>
-      <p class="hn-cap"><b>La signature</b><br>Poire &amp; caramel, beurre salé<br><span>4 à 5 personnes · 35,00 €</span></p>
+      <p class="hn-cap"><b>La signature</b><br>Poire &amp; caramel, beurre salé<br><span class="rupture">Rupture de stock</span></p>
       <img class="dc-tree l" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree l2 sm flip" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy"><img class="dc-tree r2 sm" src="noel-deco-sapin.png" alt="" aria-hidden="true" loading="lazy">
     </div>
     <div class="nl" data-noel>
@@ -736,13 +741,14 @@
           <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-praline.png" alt="Bûche Praliné" loading="lazy"></div><div class="ph"><img src="noel-decoupe-praline.jpg" alt="Coupe de la bûche praliné" loading="lazy"></div></div><h3>Bûche Praliné</h3><p class="nl-cdesc">Sabayon vanille, cœur praliné, biscuit dacquoise &amp; croustillant noisette.</p></div>
           <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-chocolat.png" alt="Bûche Chocolat" loading="lazy"></div><div class="ph"><img src="noel-decoupe-chocolat.png" alt="Coupe de la bûche chocolat" loading="lazy"></div></div><h3>Bûche Chocolat</h3><p class="nl-cdesc">Crémeux chocolat au lait, mousse au chocolat, biscuit &amp; croustillant cacao à la fleur de sel.</p></div>
           <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-fruits-rouges.png" alt="Bûche Fruits Rouges" loading="lazy"></div><div class="ph"><img src="noel-decoupe-fruits-rouges.png" alt="Coupe de la bûche fruits rouges" loading="lazy"></div></div><h3>Bûche Fruits Rouges</h3><p class="nl-cdesc">Bavaroise vanille, compotée de fruits rouges, biscuit pistache &amp; croustillant.</p></div>
-          <div class="nl-card"><div class="pp"><div class="ph"><img src="noel-bueche-exotique.png" alt="Bûche Exotique" loading="lazy"></div><div class="ph"><img src="noel-decoupe-exotique.png" alt="Coupe de la bûche exotique" loading="lazy"></div></div><h3>Bûche Exotique</h3><p class="nl-cdesc">Sabayon vanille, compotée ananas-mangue, crémeux passion, biscuit coco &amp; croustillant.</p></div>
+          <div class="nl-card out"><div class="pp"><div class="ph"><img src="noel-bueche-exotique.png" alt="Bûche Exotique" loading="lazy"></div><div class="ph"><img src="noel-decoupe-exotique.png" alt="Coupe de la bûche exotique" loading="lazy"></div></div><h3>Bûche Exotique</h3><p class="rupture">Rupture de stock</p><p class="nl-cdesc">Sabayon vanille, compotée ananas-mangue, crémeux passion, biscuit coco &amp; croustillant.</p></div>
         </div>
-        <div class="nl-sig">
+        <div class="nl-sig out">
           <div class="ph"><img src="noel-deco-buche.png" alt="La Bûche Signature Poire &amp; Caramel" loading="lazy"></div>
           <div class="tx">
             <p class="nl-kicker">Notre signature</p>
             <h3>Bûche Signature <b>Poire &amp; Caramel</b></h3>
+            <p class="rupture">Rupture de stock</p>
             <p class="nl-cdesc">Sabayon vanille, compotée de poire, biscuit dacquoise, croustillant crumble noisettes &amp; caramel au beurre salé.</p>
             <div class="nl-pricetag"><b>35,00 €</b><span>4 à 5 personnes</span></div>
           </div>

@@ -464,6 +464,13 @@
   /* --- galette des rois --- */
   .hn-galette { display: inline-block; margin: 0 0 20px; font-size: 14px; font-weight: 700; color: #4E2916; background: #F6E3B4; border: 1px solid #D9A94A; border-radius: 22px; padding: 10px 18px; text-decoration: none; }
   .nl-galette { scroll-margin-top: 130px; }
+  html.galette-on [data-galette-off], html:not(.galette-on) .nl-galette { display: none !important; }
+  .nl-galette.nl-sec { padding-top: 118px; }
+  .gl-title { font-size: clamp(38px, 9vw, 64px); line-height: 1.08; }
+  .gl-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; margin: 0 0 16px; }
+  .gl-actions .open-status { margin: 0; }
+  .gl-btn { display: inline-block; font-size: 15px; font-weight: 700; text-decoration: none; color: #F6EDE3; background: #4E2916; border-radius: 999px; padding: 13px 22px; }
+  .gl-jours { font-size: 14px; margin: 0 0 26px; }
   .gl-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
   .gl-photos .ph { aspect-ratio: 3 / 4; overflow: hidden; border-radius: 16px; box-shadow: 0 10px 22px rgba(78,41,22,0.14); }
   .gl-photos .ph:first-child { grid-column: 1 / -1; aspect-ratio: 4 / 3; }
@@ -734,8 +741,13 @@
     <section id="noel-galette" class="nl nl-sec alt nl-galette">
       <div class="nl-in">
         <p class="nl-kicker">Nouveau en boutique</p>
-        <h2 class="nl-h2">La <b>galette des rois</b> est arrivée !</h2>
+        <h1 class="nl-h2 gl-title">La <b>galette des rois</b> est arrivée !</h1>
         <p class="nl-intro">Elle vous attend en boutique, avec sa couronne.</p>
+        <div class="gl-actions">
+          <a href="tel:0130555394" class="gl-btn">Commander : 01 30 55 53 94</a>
+          <div class="open-status"><span class="dot"></span><span class="status-text">—</span></div>
+        </div>
+        <p class="gl-jours" id="glJours"><b>31 décembre :</b> 7h00 – 17h00 · <b>1er janvier :</b> fermé</p>
         <div class="gl-photos">
           <div class="ph"><img src="galette-couronnes.jpg" alt="Galettes des rois et couronnes en boutique" loading="lazy"></div>
           <div class="ph"><img src="galette-grille.jpg" alt="Galettes des rois sortant du four" loading="lazy"></div>
@@ -938,7 +950,7 @@
 
     </div>
 
-    <div class="hero hero-split" data-noel-off>
+    <div class="hero hero-split" data-noel-off data-galette-off>
       <div class="hero-media">
         <img src="accueil-tartelette.jpg" alt="Tartelette de la boutique, coupée en deux" loading="eager">
         <img class="hero-img-2" src="accueil-saint-honore.jpg" alt="Saint Honoré de la boutique" loading="eager">
@@ -953,7 +965,7 @@
     </div>
 
     <!-- carousel nouveautés -->
-    <section class="news-section" data-noel-off aria-label="Nouveautés">
+    <section class="news-section" data-noel-off data-galette-off aria-label="Nouveautés">
       <div class="news-head">
         <div>
           <p class="eyebrow-left">Nouveautés</p>
@@ -2317,8 +2329,14 @@
     tag.setAttribute('content', meta.description);
   }
 
-  var NOEL_OVER = new Date().getTime() >= new Date(2027, 0, 3).getTime();
+  var NOEL_OVER = new Date().getTime() >= new Date(2026, 11, 31).getTime();
   if (NOEL_OVER) document.documentElement.classList.add('noel-over');
+  // saison de la galette : la galette des rois occupe l'accueil jusqu'au 31 janvier
+  if (new Date().getTime() < new Date(2027, 1, 1).getTime()) document.documentElement.classList.add('galette-on');
+  if (new Date().getTime() >= new Date(2027, 0, 2).getTime()) {
+    var glJours = document.getElementById('glJours');
+    if (glJours) glJours.hidden = true;
+  }
 
   function showPage(page) {
     if (page === 'noel') page = 'home';
